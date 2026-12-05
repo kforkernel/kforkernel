@@ -89,7 +89,7 @@ Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 kforkernel@localhost:~$ ./whoami --verbose
 
 USER:       kforkernel
-ROLE:       Aspiring Systems Programmer | OSev & Kernel Enthusiast | Hardware Tinkerer | Linux Enjoyer | BSD Lover
+ROLE:       Aspiring Systems Programmer | OSDev & Kernel Enthusiast | Hardware Tinkerer | Linux Enjoyer | BSD Lover
 MISSION:    Exploring how computers work from bare-metal hardware up to userspace.
 ```
 
