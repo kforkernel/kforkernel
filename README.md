@@ -210,7 +210,8 @@ OPTIONS
               Available for full-time and part-time roles, internships,
               and apprenticeships across Systems Engineering, Embedded/
               Firmware, Linux Infrastructure, Networking, Systems
-              Administration, IT/Tech Support and General IT positions.
+              Administration, Cybersecurity, IT/Tech Support
+              and General IT positions.
 
        --sponge
               High-bandwidth junior engineer eager to absorb best practices
@@ -246,7 +247,7 @@ EXIT STATUS
        0      Ready to onboard and ship production code and administer systems.
 
 SEE ALSO
-       focus(2), roadmap.c(3), contact.asm(5), fortune(6)
+       focus(2), roadmap.c(3), contact.asm(5)
 ```
 
 ---
