@@ -52,11 +52,17 @@
 
 <br>
 
-
+<!--
 <p align="center">
   <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs?username=kforkernel&layout=compact&langs_count=4&theme=midnight-purple&card_width=850" alt="Most Used Languages" />
 </p>
-
+-->
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="assets/bonsai-dark.svg" />
+  <img src="assets/bonsai-light.svg" width="600"
+       alt="My GitHub bonsai" />
+</picture>
 
 
 ---
