@@ -56,7 +56,7 @@
 <p align="center">
   <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs?username=kforkernel&layout=compact&langs_count=4&theme=midnight-purple&card_width=850" alt="Most Used Languages" />
 </p>
--->
+
 <picture>
   <source media="(prefers-color-scheme: dark)"
           srcset="assets/bonsai-dark.svg" />
@@ -64,6 +64,14 @@
        alt="My GitHub bonsai" />
 </picture>
 <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bonsai-dark.svg" />
+    <img src="assets/bonsai-light.svg" width="750" alt="My GitHub bonsai" />
+  </picture>
+</p>
+
 
 
 ---
@@ -83,7 +91,7 @@ _     __            _                   _
 
        .--.          kforkernel@localhost
       |    |         -----------------
-      |    |         LANGUAGES: Rust, C, C++, Python, Bash, HTML/CSS, SQL
+      |    |         LANGUAGES: Rust, C, C++, Python, Bash, HTML, CSS, SQL
      //   \ \        OS:        Linux, FreeBSD, OpenBSD, Android, Windows (7/10/11), Cisco IOS
     (|     | )       SYSADMIN:  RHCSA-level Linux Administration
    /'\_   _/`\       KERNEL:    OS Development [IN PROGRESS]
@@ -116,107 +124,6 @@ MISSION:    Exploring how computers work from bare-metal hardware up to userspac
    --|   MODE:   Bare-Metal   |--
      '------------------------'
        |  |  |  |  |  |  |  |
-```
-
----
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F3F500&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+ls+-la+~%2Finterests%2F" alt="Typing SVG" />
-</a>
-
-```text
-drwxr-xr-x  2 kforkernel wheel  4096 Nov 22 05:22 .
-drwxr-xr-x 14 kforkernel wheel  4096 Nov 22 05:22 ..
--rw-r--r--  1 kforkernel wheel   512 Nov 22 05:22 os_and_kernel.txt      # OS architecture, kernel programming, memory management
--rw-r--r--  1 kforkernel wheel   512 Nov 22 05:22 systems_prog.txt       # Low-level Rust & C/C++, Linux internals
--rw-r--r--  1 kforkernel wheel   512 Nov 22 05:22 infra_and_net.txt      # Linux sysadmin, routing/switching, network protocols
--rw-r--r--  1 kforkernel wheel   512 Nov 22 05:22 hardware_embedded.txt  # MCU firmware, circuit design, bare-metal prototyping
-```
-
----
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=BE00F5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+cat+%2Fusr%2Fbin%2Fprojects.rs" alt="Typing SVG" />
-</a>
-
-```rust
-#![allow(dead_code)]
-use std::{
-    net::{IpAddr, TcpStream},
-    os::unix::fs::PermissionsExt,
-    process::Command,
-    sync::Arc,
-};
-
-struct Engineer {
-    focus: &'static [&'static str],
-    infrastructure: Infrastructure,
-    projects: Projects,
-    security: Security,
-}
-
-struct Infrastructure {
-    networking: &'static [&'static str],
-    self_hosted: &'static [&'static str],
-}
-
-struct Projects {
-    systems_cli: &'static [&'static str],
-    embedded_firmware: &'static [&'static str],
-}
-
-struct Security {
-    offensive_labs: &'static [&'static str],
-    cryptography: &'static [&'static str],
-}
-
-pub fn build_profile() -> Engineer {
-    Engineer {
-        focus: &[
-            "Linux Systems Administration",
-            "Low-Level & OS Development",
-            "Embedded Firmware Engineering",
-            "Network Architecture",
-        ],
-        infrastructure: Infrastructure {
-            networking: &[
-                "Multi-VLAN segmented enterprise topologies (L2/L3 switching)",
-                "Dynamic routing via OSPF & custom static routing tables",
-                "Link aggregation using EtherChannel (LACP/PAgP)",
-                "Core network services: DHCP, hardened SSH, & LAN provisioning",
-            ],
-            self_hosted: &[
-                "Encrypted DNS sinkhole (AdGuard Home) with DNS-over-TLS (DoT)",
-                "Internal PKI & custom Certificate Authority (CA) for local HTTPS",
-                "Privacy-respecting metasearch engine (SearXNG)",
-                "Multi-protocol file storage servers (SMB/Samba & FTP)",
-            ],
-        },
-        projects: Projects {
-            systems_cli: &[
-                "Rust: Cryptographic file encryption utility",
-                "Rust: Data compression & archival CLI tool",
-                "Rust: SHA checksum hashing & integrity verification tool",
-                "Python: Terminal-based raw HTTP/HTTPS web client",
-                "C: Command line utilities and games",  
-            ],
-            embedded_firmware: &[
-                "Bare-metal C/C++ firmware for microcontroller (MCU) peripherals",
-                "PWM actuation control for DC motors & servo positioning",
-                "Digital tilt-switch telemetry & inversion state detection",
-                "GPIO hardware state signaling & deterministic interrupt handling",
-            ],
-        },
-        security: Security {
-            offensive_labs: &[
-                "Penetration testing & vulnerability assessment in isolated virtualised labs",
-                "Linux privilege escalation, network enumeration & post exploitation",
-            ],
-            cryptography: &[
-                "End-to-end TLS certificate lifecycle management",
-                "Symmetric/asymmetric cipher implementation & cryptographic hashing",
-            ],
-        },
-    }
-}
 ```
 
 ---
@@ -290,27 +197,23 @@ NAME
        kforkernel - Systems, Embedded, Linux & Network Infrastructure Engineer
 
 SYNOPSIS
-       kforkernel [--hire] [--intern] [--freelance] [--interview] [--jobseeker]
+       kforkernel [--hire] [--location] [--freelance] [--interview] [--jobseeker]
 
 DESCRIPTION
-       Motivated systems programmer with hands-on experience in C, Rust,
-       systems administration, networking, and bare-metal hardware programming.
-       Proven ability to learn complex architectures from the ground up—
-       demonstrated by writing a shell, Linux coreutils from scratch,
-       and studying OS kernel internals.
+       Motivated Systems Programmer with hands-on experience in C, Rust, Web Design,
+       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware Programming.
+       Eager to dive deeper into embedded/MCU development, OS kernels, and low-level systems,
+       backed by a strong interest in Linux administration and network engineering.
 
 OPTIONS
        --hire
               Available for Systems, Embedded, Systems Administration,
-              Networking, Help Desk/IT Support & Linux Infrastructure roles.
+              Networking, Help Desk/IT Support, Linux Infrastructure roles
+              and general IT jobs.
 
        --intern
               Open to Systems Engineering, Kernel, Firmware,
               Cybersecurity, IT/Tech Support Internships/Apprenticeships.
-
-       --interview
-              Ready for technical screenings, live C/Rust coding, and
-              system architecture discussions.
 
        --location
               Based in London (UK), available for in person, hybrid and remote jobs.
@@ -380,5 +283,5 @@ root@kforkernel:~\$ sudo dmesg -T | tail -n 7
 "Some motivating quote or something" — kforkernel ...probably
 ```
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&background=000000&vCenter=true&multiline=true&repeat=false&width=850&height=70&lines=root%40kforkernel%3A~%2F%24+sudo+poweroff+%26%26+sudo+rm+-rf+%2F+--no-preserve-root;root%40kforkernel%3A~%2F%24+%E2%96%88" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F100F7&background=000000&vCenter=true&multiline=true&repeat=false&width=850&height=75&lines=root%40kforkernel%3A~%2F%24+sudo+poweroff+%26%26+sudo+rm+-rf+%2F+--no-preserve-root;root%40kforkernel%3A~%2F%24+%E2%96%88" alt="Typing SVG" />
 </a>
