@@ -63,6 +63,7 @@
   <img src="assets/bonsai-light.svg" width="600"
        alt="My GitHub bonsai" />
 </picture>
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 
 ---
