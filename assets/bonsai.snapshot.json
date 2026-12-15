@@ -1,0 +1,67 @@
+{
+  "schema": 3,
+  "login": "kforkernel",
+  "account_id": 344687368,
+  "range": {
+    "from": "2026-01-01",
+    "to": "2026-12-14"
+  },
+  "observed_on": "2026-12-14",
+  "collected_with": "gitbonsai 0.7.0",
+  "language_colors": {
+    "Assembly": "#6e4c13",
+    "C": "#555555",
+    "Python": "#3572a5",
+    "Rust": "#dea584"
+  },
+  "days": [
+    {
+      "date": "2026-10-19",
+      "total": 1,
+      "by_language": {}
+    },
+    {
+      "date": "2026-11-21",
+      "total": 106,
+      "by_language": {
+        "C": 18,
+        "Python": 5,
+        "Rust": 78
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "total": 22,
+      "by_language": {}
+    },
+    {
+      "date": "2026-11-23",
+      "total": 18,
+      "by_language": {
+        "C": 18
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "total": 14,
+      "by_language": {
+        "C": 7
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "total": 8,
+      "by_language": {
+        "Assembly": 7
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "total": 13,
+      "by_language": {
+        "Assembly": 11
+      }
+    }
+  ],
+  "truncated_windows": []
+}
