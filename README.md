@@ -271,6 +271,9 @@ _connect:
     lea  rdx, [rel website]     ; Portfolio & kernel notes (WIP)
     ret
 ```
+[![Email](https://img.shields.io/badge/Email-contact%40kforkernel.com-00F3F5?style=for-the-badge&logo=maildotru&logoColor=black)](mailto:contact@kforkernel.com)
+[![Matrix](https://img.shields.io/badge/Matrix-%40kforkernel%3Amatrix.org-39FF14?style=for-the-badge)](matrix.to/#/@kforkernel:matrix.org)
+![Website](https://img.shields.io/badge/Website-503%20Under%20Development-FF6800?style=for-the-badge)
 
 ---
 
