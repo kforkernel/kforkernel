@@ -271,9 +271,16 @@ _connect:
     lea  rdx, [rel website]     ; Portfolio & kernel notes (WIP)
     ret
 ```
-[![Email](https://img.shields.io/badge/Email-contact%40kforkernel.com-00F3F5?style=for-the-badge&logo=maildotru&logoColor=black)](mailto:contact@kforkernel.com)
-[![Matrix](https://img.shields.io/badge/Matrix-%40kforkernel%3Amatrix.org-39FF14?style=for-the-badge)](matrix.to/#/@kforkernel:matrix.org)
-![Website](https://img.shields.io/badge/Website-503%20Under%20Development-FF6800?style=for-the-badge)
+<p align="center">
+  <a href="https://github.com/kforkernel"><img src="https://img.shields.io/badge/GitHub-kforkernel-00F3F5?style=for-the-badge&labelColor=111111" alt="GitHub"></a>
+  <a href="mailto:contact@kforkernel.com"><img src="https://img.shields.io/badge/Email-contact%40kforkernel.com-FF007F?style=for-the-badge&labelColor=111111" alt="Email"></a>
+  <a href="https://matrix.to/#/@kforkernel:matrix.org"><img src="https://img.shields.io/badge/Matrix-%40kforkernel%3Amatrix.org-39FF14?style=for-the-badge&labelColor=111111" alt="Matrix"></a>
+  <br>
+  <a href="https://kforkernel.com"><img src="https://img.shields.io/badge/Website-503%20UNAVAILABLE-FFE600?style=for-the-badge&labelColor=111111" alt="Website">
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-kforkernel-FF0033?style=for-the-badge&labelColor=111111" alt="LinkedIn"></a>
+</p>
+
+
 
 ---
 
@@ -281,7 +288,6 @@ _connect:
 </a>
 
 ```text
-root@kforkernel:~\$ sudo dmesg -T | tail -n 7
    ____  _   _ ____   ___    ______   _______ 
   / ___|| | | |  _ \ / _ \  | __ ) \ / / ____|
   \___ \| | | | | | | | | | |  _ \\ V /|  _|  
