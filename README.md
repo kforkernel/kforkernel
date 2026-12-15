@@ -89,7 +89,7 @@ _     __            _                   _
 [ ring 0 // bare-metal -> userspace ]
 
 
-       .--.          kforkernel@localhost
+       .--.          root@kforkernel
       |    |         -----------------
       |    |         LANGUAGES: Rust, C, C++, Python, Bash, HTML, CSS, SQL
      //   \ \        OS:        Linux, FreeBSD, OpenBSD, Android, Windows (7/10/11), Cisco IOS
@@ -98,10 +98,10 @@ _     __            _                   _
    \___)=(___/       NETWORK:   CCNA-level Networking & Protocols
                      HARDWARE:  MCU Programming, Circuit Design & Prototyping
 
-kforkernel@localhost:~$ uname -a
+root@kforkernel:~$ uname -a
 Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 
-kforkernel@localhost:~$ ./whoami --verbose
+root@kforkernel:~$ ./whoami --verbose
 
 USER:       kforkernel
 ROLE:       Aspiring Systems Programmer | OSDev & Kernel Enthusiast | Hardware Tinkerer | Linux Enjoyer | BSD Lover
@@ -197,7 +197,7 @@ NAME
        kforkernel - Systems, Embedded, Linux & Network Infrastructure Engineer
 
 SYNOPSIS
-       kforkernel [--hire] [--location] [--freelance] [--interview] [--jobseeker]
+       kforkernel [--hire] [--sponge] [--education] [--location]
 
 DESCRIPTION
        Motivated Systems Programmer with hands-on experience in C, Rust, Web Design,
@@ -207,13 +207,20 @@ DESCRIPTION
 
 OPTIONS
        --hire
-              Available for Systems, Embedded, Systems Administration,
-              Networking, Help Desk/IT Support, Linux Infrastructure roles
-              and general IT jobs.
+              Available for full-time and part-time roles, internships,
+              and apprenticeships across Systems Engineering, Embedded/
+              Firmware, Linux Infrastructure, Networking, Systems
+              Administration, IT/Tech Support and General IT positions.
 
-       --intern
-              Open to Systems Engineering, Kernel, Firmware,
-              Cybersecurity, IT/Tech Support Internships/Apprenticeships.
+       --sponge
+              High-bandwidth junior engineer eager to absorb best practices
+              from senior developers, sysadmins, and network engineers while
+              tackling real production tickets.
+
+       --education
+              Holds diplomas in both Engineering and Computing, providing a
+              formal foundation across hardware electronics, computer design,
+              precision machining, and software development.
 
        --location
               Based in London (UK), available for in person, hybrid and remote jobs.
@@ -224,14 +231,11 @@ KEY STRENGTHS
        * Microcontroller firmware, debugging, and hardware prototyping
        * Self-directed problem solver who reads specs and datasheets
        * Strong passion for IT and learning new things
-       * Technical curiosity and creativity, constantly building, tinkering, and exploring new tools
+       * Technical curiosity and creativity, constantly building and exploring new tools
        * Can work under pressure and in limited time constraints
        * Problem isolation and analytical thinking 
 
 FILES
-       /usr/bin/projects.rs
-              Completed projects and builds.
-
        ~/projects/roadmap.c
               Source-level overview of active systems and Linux builds.
 
@@ -242,7 +246,7 @@ EXIT STATUS
        0      Ready to onboard and ship production code and administer systems.
 
 SEE ALSO
-       contact.asm(7), resume(1), fortune(6)
+       focus(2), roadmap.c(3), contact.asm(5), fortune(6)
 ```
 
 ---
