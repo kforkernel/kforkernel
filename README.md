@@ -4,11 +4,7 @@
 
 **Systems Programmer • OS & Kernel Enthusiast • Hardware Tinkerer**  
 
-[![Email](https://shields.io)](mailto:contact@kforkernel.com)
-|
-[![Matrix](https://shields.io)](https://matrix.to/#/@kforkernel:matrix.org)
-|
-[![Website {Currently Unavailable}](https://shields.io)](https://kforkernel.com)
+[Contact Information](#contact)
 
 </div>
 
@@ -251,6 +247,8 @@ SEE ALSO
 ```
 
 ---
+
+<a name="contact"></a>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F3F5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+cat+~%2Farch%2Fx86_64%2Fcontact.asm" alt="Typing SVG" />
 </a>
