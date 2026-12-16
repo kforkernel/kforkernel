@@ -1,0 +1,75 @@
+<svg width="850" height="310" viewBox="0 0 850 310" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #050505; stroke: #222222; stroke-width: 1.5; rx: 8; }
+    .header-text { font-family: 'Fira Code', monospace; font-size: 12px; fill: #666666; }
+    .log {
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      fill: #888888;
+      opacity: 0;
+    }
+    .log-warn { fill: #FF6800; }
+    .log-1 { animation: reveal 0.4s forwards 0.2s; }
+    .log-2 { animation: reveal 0.4s forwards 0.7s; }
+    .log-3 { animation: reveal 0.4s forwards 1.2s; }
+    
+    .ascii {
+      font-family: 'Fira Code', monospace;
+      font-size: 14px;
+      fill: #FF6800;
+      white-space: pre;
+      opacity: 0;
+      animation: reveal 0.5s forwards 1.7s, neonPulse 2.5s infinite alternate 2.2s;
+    }
+    .quote {
+      font-family: 'Fira Code', monospace;
+      font-size: 13px;
+      fill: #F100F7;
+      opacity: 0;
+      animation: reveal 1s ease-in forwards 2.3s;
+    }
+    .cursor {
+      fill: #39FF14;
+      opacity: 0;
+      animation: reveal 0.1s forwards 2.8s, blink 1s step-end infinite 2.8s;
+    }
+
+    @keyframes reveal {
+      to { opacity: 1; }
+    }
+    @keyframes neonPulse {
+      0% { filter: drop-shadow(0 0 2px #FF6800); }
+      100% { filter: drop-shadow(0 0 9px #FF6800); }
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect class="bg" x="2" y="2" width="846" height="306" />
+  <circle cx="20" cy="18" r="5" fill="#FF3131" />
+  <circle cx="38" cy="18" r="5" fill="#FFD300" />
+  <circle cx="56" cy="18" r="5" fill="#39FF14" />
+  <text class="header-text" x="425" y="22" text-anchor="middle">root@kforkernel: ~ (dmesg)</text>
+
+  <!-- Simulated Kernel Shutdown Logs -->
+  <text class="log log-1" x="25" y="52">[  OK  ] Stopped target Graphical Interface.</text>
+  <text class="log log-2" x="25" y="70">[  OK  ] systemd-shutdown[1]: Sending SIGTERM to remaining processes...</text>
+  <text class="log log-warn log-3" x="25" y="88">[WARN] reboot: Power down initiated by kforkernel</text>
+
+  <!-- ASCII Art -->
+  <text class="ascii" x="425" y="115" text-anchor="middle" xml:space="preserve">
+   ____  _   _ ____   ___    ______   _______ 
+  / ___|| | | |  _ \ / _ \  | __ ) \ / / ____|
+  \___ \| | | | | | | | | | |  _ \\ V /|  _|  
+   ___) | |_| | |_| | |_| | | |_) || | | |___ 
+  |____/ \___/|____/ \___/  |____/ |_| |_____|
+  </text>
+
+  <!-- Quote & Blinking Cursor -->
+  <text class="quote" x="418" y="265" text-anchor="middle">
+    "Some motivating quote or something" — kforkernel ...probably
+  </text>
+  <rect class="cursor" x="668" y="253" width="8" height="15" />
+</svg>
