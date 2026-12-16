@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: jihoo12/github-readme-svg@v4
+      - uses: jihoo12/github-readme-svg@main
         id: svg
         with:
           style: contrib-galaxy
