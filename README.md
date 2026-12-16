@@ -93,6 +93,7 @@ _     __            _                   _
    /'\_   _/`\       KERNEL:    OS Development [IN PROGRESS]
    \___)=(___/       NETWORK:   CCNA-level Networking & Protocols
                      HARDWARE:  MCU Programming, Circuit Design & Prototyping
+                     Cybersecurity:  Pentesting and Security Practices
 
 root@kforkernel:~$ uname -a
 Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
@@ -100,8 +101,8 @@ Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 root@kforkernel:~$ ./whoami --verbose
 
 USER:       kforkernel
-ROLE:       Aspiring Systems Programmer | OSDev & Kernel Enthusiast | Hardware Tinkerer | Linux Enjoyer | BSD Lover
-MISSION:    Exploring how computers work from bare-metal hardware up to userspace.
+ROLE:       Aspiring Systems Programmer | OSDev & Kernel Enthusiast | Hardware Tinkerer | Unix-Like Systems Enjoyer | Packet Chaser
+MISSION:    Understanding computing from raw binary up to userspace.
 ```
 
 ---
