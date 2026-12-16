@@ -155,6 +155,8 @@ int main(void){
 
     printf("Capabilities mask: 0x%016" PRIX64 "\n", capabilities);
 
+    /* ################### MY PROJECTS BELOW IN C STYLE SYNTAX ################### */
+
     Project projects[] ={
         {
             .name   = "friction",
@@ -370,4 +372,6 @@ _connect:
   </a>
 </p>
 
-<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+<p align=center>
+  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+</p>
