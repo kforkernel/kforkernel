@@ -2,12 +2,12 @@
   <title>Hi, I&#x27;m kforkernel 👋</title>
   <defs>
     <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
-      <stop offset="0" stop-color="#ff6b6b" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#1a1023" stop-opacity="0"/>
+      <stop offset="0" stop-color="#00d2ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#03122b" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff6b6b"><animate attributeName="stop-color" values="#ff6b6b;#feca57;#ff9ff3;#ff6b6b" dur="8s" repeatCount="indefinite"/></stop>
-      <stop offset="100%" stop-color="#ff9ff3"><animate attributeName="stop-color" values="#ff9ff3;#ff6b6b;#feca57;#ff9ff3" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="0%" stop-color="#00d2ff"><animate attributeName="stop-color" values="#00d2ff;#3a7bd5;#48dbfb;#00d2ff" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#48dbfb"><animate attributeName="stop-color" values="#48dbfb;#00d2ff;#3a7bd5;#48dbfb" dur="8s" repeatCount="indefinite"/></stop>
     </linearGradient>
     <filter id="soft" x="-100%" y="-200%" width="300%" height="500%"><feGaussianBlur stdDeviation="22"/></filter>
     <clipPath id="frame"><rect width="900" height="320" rx="18"/></clipPath>
@@ -18,7 +18,7 @@
     .tag    { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
     .name   { font: 800 46px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#grad); }
     .sub    { font: 500 15px ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #9aa7b8; letter-spacing: 1px; }
-    .ripple { fill: none; stroke: #feca57; stroke-width: 1.5; animation: ripple 4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .ripple { fill: none; stroke: #3a7bd5; stroke-width: 1.5; animation: ripple 4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
     .core   { animation: breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
     @keyframes flow    { to { stroke-dashoffset: -120; } }
@@ -28,7 +28,7 @@
   </style>
 
   <g clip-path="url(#frame)">
-    <rect width="900" height="320" fill="#1a1023"/>
+    <rect width="900" height="320" fill="#03122b"/>
     <rect width="900" height="320" fill="url(#bgGlow)"/>
     <circle class="star" cx="575.5" cy="8.0" r="0.93" style="animation-duration:2.67s;animation-delay:-3.68s"/>
     <circle class="star" cx="609.0" cy="285.5" r="0.70" style="animation-duration:3.27s;animation-delay:-0.15s"/>
@@ -101,7 +101,7 @@
     <circle class="star" cx="715.8" cy="72.8" r="0.63" style="animation-duration:2.58s;animation-delay:-1.64s"/>
     <circle class="star" cx="777.9" cy="309.4" r="0.93" style="animation-duration:3.92s;animation-delay:-2.00s"/>
     <ellipse class="ring" cx="450.0" cy="160.0" rx="255" ry="72" style="animation-duration:10s"/><ellipse class="ring" cx="450.0" cy="160.0" rx="345" ry="102" style="animation-duration:16s"/><ellipse class="ring" cx="450.0" cy="160.0" rx="425" ry="134" style="animation-duration:22s"/>
-    <ellipse class="core" cx="450.0" cy="160.0" rx="170" ry="40" fill="#ff6b6b" filter="url(#soft)"/>
+    <ellipse class="core" cx="450.0" cy="160.0" rx="170" ry="40" fill="#00d2ff" filter="url(#soft)"/>
     <ellipse class="ripple" cx="450.0" cy="160.0" rx="110" ry="31"/>
     <ellipse class="ripple" cx="450.0" cy="160.0" rx="110" ry="31" style="animation-delay:-2s"/>
     
@@ -113,8 +113,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-0.00s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-17.2" y="-14" width="34.4" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-5.2" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-17.2" y="-14" width="34.4" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-5.2" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">C</text>
       </g>
     </g>
@@ -126,8 +126,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-2.29s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-43.0" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-43.0" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">ASM x86_64</text>
       </g>
     </g>
@@ -139,8 +139,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-4.57s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-17.8" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-17.8" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Bash</text>
       </g>
     </g>
@@ -152,8 +152,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-6.86s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-26.2" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-26.2" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Docker</text>
       </g>
     </g>
@@ -165,8 +165,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-9.14s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-13.6" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-13.6" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">SQL</text>
       </g>
     </g>
@@ -178,8 +178,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-11.43s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-43.0" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-43.0" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">VirtualBox</text>
       </g>
     </g>
@@ -191,8 +191,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="16s" begin="-13.71s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-42.4" y="-14" width="84.8" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-30.4" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-42.4" y="-14" width="84.8" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-30.4" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Libvirt</text>
       </g>
     </g>
@@ -204,8 +204,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-2.30s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-17.8" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-17.8" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Rust</text>
       </g>
     </g>
@@ -217,8 +217,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-5.73s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-34.0" y="-14" width="68.0" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-22.0" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-34.0" y="-14" width="68.0" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-22.0" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Linux</text>
       </g>
     </g>
@@ -230,8 +230,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-9.16s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-17.8" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-17.8" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">HTML</text>
       </g>
     </g>
@@ -243,8 +243,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-12.59s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-42.4" y="-14" width="84.8" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-30.4" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-42.4" y="-14" width="84.8" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-30.4" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Arduino</text>
       </g>
     </g>
@@ -256,8 +256,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-16.01s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-50.8" y="-14" width="101.6" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-38.8" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-50.8" y="-14" width="101.6" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-38.8" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Cisco IOS</text>
       </g>
     </g>
@@ -269,8 +269,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-19.44s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-17.8" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-29.8" y="-14" width="59.6" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-17.8" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">QEMU</text>
       </g>
     </g>
@@ -282,8 +282,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="24s" begin="-22.87s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-43.0" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-55.0" y="-14" width="110.0" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-43.0" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Cloudflare</text>
       </g>
     </g>
@@ -295,8 +295,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-4.60s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-13.6" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-13.6" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">C++</text>
       </g>
     </g>
@@ -308,8 +308,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-10.27s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-13.6" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-13.6" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">BSD</text>
       </g>
     </g>
@@ -321,8 +321,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-15.93s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-13.6" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-13.6" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">CSS</text>
       </g>
     </g>
@@ -334,8 +334,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-21.60s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#1a1023" stroke="#ff9ff3" stroke-width="1.5"/>
-        <circle cx="-26.2" cy="0" r="3.5" fill="#ff9ff3"/>
+        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#03122b" stroke="#48dbfb" stroke-width="1.5"/>
+        <circle cx="-26.2" cy="0" r="3.5" fill="#48dbfb"/>
         <text x="6" y="5" text-anchor="middle" class="tag">Python</text>
       </g>
     </g>
@@ -347,8 +347,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-27.27s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#1a1023" stroke="#ff6b6b" stroke-width="1.5"/>
-        <circle cx="-26.2" cy="0" r="3.5" fill="#ff6b6b"/>
+        <rect x="-38.2" y="-14" width="76.4" height="28" rx="14" fill="#03122b" stroke="#00d2ff" stroke-width="1.5"/>
+        <circle cx="-26.2" cy="0" r="3.5" fill="#00d2ff"/>
         <text x="6" y="5" text-anchor="middle" class="tag">VMWare</text>
       </g>
     </g>
@@ -360,8 +360,8 @@
           keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
         <animate attributeName="opacity" dur="34s" begin="-32.93s" repeatCount="indefinite"
           values=".85;1;.85;.35;.85" keyTimes="0;.25;.5;.75;1"/>
-        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#1a1023" stroke="#feca57" stroke-width="1.5"/>
-        <circle cx="-13.6" cy="0" r="3.5" fill="#feca57"/>
+        <rect x="-25.6" y="-14" width="51.2" height="28" rx="14" fill="#03122b" stroke="#3a7bd5" stroke-width="1.5"/>
+        <circle cx="-13.6" cy="0" r="3.5" fill="#3a7bd5"/>
         <text x="6" y="5" text-anchor="middle" class="tag">KVM</text>
       </g>
     </g>
