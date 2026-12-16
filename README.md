@@ -1,5 +1,8 @@
 > [!TIP]
-> **Display Notice:** This profile is designed for **Dark Mode** (`Settings → Appearance → Dark default`).
+> **Display Notice:** This profile is best viewed in **Dark Mode** (`Settings → Appearance → Dark default`), or switch your browser theme to Dark Mode without signing in:
+> * **Chrome:** `Settings → Appearance → Mode → Dark`
+> * **Firefox:** `Settings → General → Website appearance → Dark`
+
 
 
 
