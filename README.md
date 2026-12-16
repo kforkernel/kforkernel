@@ -60,25 +60,6 @@
   </picture>
 </p>
 
-
-<!--
-
-<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
--->
-<!--
-<a href="https://github-readme-insight-terminal-asci.vercel.app/"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=kforkernel&amp;theme=win98&amp;color=1" alt="ASCII avatar"></a>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bonsai-dark.svg" />
-    <img src="assets/bonsai-light.svg" width="750" alt="My GitHub bonsai" />
-  </picture>
-</p>
-
--->
-
-
-
-
 ---
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F50000&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+fastfetch+--config+minimal" alt="Typing SVG" />
@@ -112,7 +93,9 @@
 </a>
 
 ```c
-/* ################### MY PROJECTS BELOW IN C STYLE SYNTAX IN int main(void) LOOK FOR #'D COMMENT ################### */
+/* ########################################################################################## *
+ * #         MY PROJECTS BELOW IN C-STYLE SYNTAX IN int main(void) — LOOK FOR # BOX         # *
+ * ########################################################################################## */
 
 #include <stdio.h>
 #include <stddef.h>
@@ -162,7 +145,9 @@ int main(void){
 
     printf("Capabilities mask: 0x%016" PRIX64 "\n", capabilities);
 
-    /* ################### MY PROJECTS BELOW IN C STYLE SYNTAX ################### */
+    /* ##################################################################################### *
+     * #                        MY PROJECTS BELOW IN C-STYLE SYNTAX                        # *
+     * ##################################################################################### */
 
     Project projects[] ={
         {
