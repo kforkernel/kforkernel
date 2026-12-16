@@ -204,6 +204,11 @@ int main(void){
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F50089&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+man+kforkernel" alt="Typing SVG" />
 </a>
 
+<p align="center">
+  <img src="./assets/manpage.svg" alt="kforkernel(1) man page" width="100%" />
+</p>
+
+
 ```text
 KFORKERNEL(1)               Candidate Manual               KFORKERNEL(1)
 
