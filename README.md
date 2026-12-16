@@ -232,6 +232,7 @@ _connect:
     lea  rdx, [rel website]     ; Portfolio & kernel notes (WIP)
     ret
 ```
+
 <p align="center">
   <a href="https://github.com/kforkernel"><img src="https://img.shields.io/badge/GitHub-kforkernel-00F3F5?style=for-the-badge&labelColor=111111" alt="GitHub"></a>
   <a href="mailto:contact@kforkernel.com"><img src="https://img.shields.io/badge/Email-contact%40kforkernel.com-FF007F?style=for-the-badge&labelColor=111111" alt="Email"></a>
