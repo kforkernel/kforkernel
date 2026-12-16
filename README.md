@@ -56,7 +56,7 @@
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F50000&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+fastfetch+--config+minimal" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F50000&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%24+fastfetch+--config+minimal" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -65,7 +65,7 @@
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000FF5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+cat+~%2Fprojects%2Froadmap.c" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000FF5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%24+cat+~%2Fprojects%2Froadmap.c" alt="Typing SVG" />
 </a>
 
 ```c
@@ -201,7 +201,7 @@ int main(void){
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF00EC&background=000000&vCenter=true&width=950&lines=root%40kforkernel%3A~%2F%24+MANPAGER%3D%22sh+-c+'col+-bx+%7C+bat+-l+man+-p'%22+man+kforkernel" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF00EC&background=000000&vCenter=true&width=950&lines=root%40kforkernel%3A~%24+MANPAGER%3D%22sh+-c+'col+-bx+%7C+bat+-l+man+-p'%22+man+kforkernel" alt="Typing SVG" /></a>
 
 <p align="center">
   <img src="./assets/manpage.svg" alt="kforkernel(1) man page" width="100%" />
@@ -273,7 +273,7 @@ u-->
 
 <a name="contact"></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F3F5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+cat+~%2Farch%2Fx86_64%2Fcontact.asm" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F3F5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%24+cat+~%2Farch%2Fx86_64%2Fcontact.asm" alt="Typing SVG" />
 </a>
 
 ```nasm
@@ -305,7 +305,7 @@ _connect:
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6800&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+sudo+dmesg+-T+%7C+tail+-n+7" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6800&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%24+sudo+dmesg+-T+%7C+tail+-n+7" alt="Typing SVG" />
 </a>
 
 ```text
@@ -318,7 +318,7 @@ _connect:
 "Some motivating quote or something" — kforkernel ...probably
 ```
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F100F7&background=000000&vCenter=true&multiline=true&repeat=false&width=850&height=75&lines=root%40kforkernel%3A~%2F%24+sudo+poweroff+%26%26+sudo+rm+-rf+%2F+--no-preserve-root;root%40kforkernel%3A~%2F%24+%E2%96%88" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F100F7&background=000000&vCenter=true&multiline=true&repeat=false&width=850&height=75&lines=root%40kforkernel%3A~%24+sudo+poweroff+%26%26+sudo+rm+-rf+%2F+--no-preserve-root;root%40kforkernel%3A~%24+%E2%96%88" alt="Typing SVG" />
 </a>
 
 <p align=center>
