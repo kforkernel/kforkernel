@@ -1,9 +1,5 @@
 <div align="center">
-![Banner](assets/orbit.svg)
-# `kforkernel@welcome:$ 👋`
-
-**Systems Programmer • OS & Kernel Enthusiast • Hardware Tinkerer**  
-
+<p align="center"><img src="assets/orbit.svg" alt="Banner" width="100%"/></p>
 [Contact Information](#contact)
 
 </div>
