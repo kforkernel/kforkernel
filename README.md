@@ -2,6 +2,8 @@
 <p align="center"><img src="assets/orbit.svg" alt="Banner" width="100%"/></p>
 </div>
 
+<br>
+
 <p align="center">
   <a href="#contact">
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=435&height=35&lines=%24+.%2Fcontact.sh+--jump" alt="Contact Information" />
@@ -208,6 +210,7 @@ int main(void){
 </p>
 
 <img src="./assets/contrib-galaxy.svg" alt="Contribution Galaxy" width="100%" />
+
 
 ---
 
