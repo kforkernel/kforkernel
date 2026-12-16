@@ -242,7 +242,7 @@ _connect:
   <a href="https://matrix.to/#/@kforkernel:matrix.org"><img src="https://img.shields.io/badge/Matrix-%40kforkernel%3Amatrix.org-39FF14?style=for-the-badge&labelColor=111111" alt="Matrix"></a>
   <br>
   <a href="https://kforkernel.com"><img src="https://img.shields.io/badge/Website-503%20UNAVAILABLE-FFE600?style=for-the-badge&labelColor=111111" alt="Website">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-kforkernel-FF0033?style=for-the-badge&labelColor=111111" alt="LinkedIn"></a>
+  <a href="https://kforkernel.github.io/kforkernel/panic.html"><img src="https://img.shields.io/badge/ROOT-ACCESS%20DENIED-FF0033?style=for-the-badge&labelColor=111111" alt="Panic"></a>
 </p>
 
 
