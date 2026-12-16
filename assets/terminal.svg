@@ -7,11 +7,11 @@
       fill: #e6edf3;
       white-space: pre;
     }
-    .prompt { fill: #7ee787; font-weight: bold; }
-    .key { fill: #79c0ff; font-weight: bold; }
+    .prompt { fill: #39ff14; font-weight: bold; } /* Neon green (root@kforkernel) */
+    .key { fill: #ff1744; font-weight: bold; }    /* Neon red (CAPS labels) */
     .muted { fill: #8b949e; }
-    .banner { fill: #a5d6ff; }
-    .tux { fill: #d2a8ff; }
+    .banner { fill: #ff10f0; }                    /* Hot neon pink (kforkernel ASCII) */
+    .tux { fill: #bc13fe; }                       /* Neon purple (Tux) */
 
     .line {
       opacity: 0;
