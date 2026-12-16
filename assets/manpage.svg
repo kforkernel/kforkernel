@@ -1,9 +1,9 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1080" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1055" width="100%">
   <style>
     .term-text {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
       font-size: 13.5px;
+      xml:space: preserve;
     }
     .header-meta { fill: #6c7086; }
     .section { fill: #cba6f7; font-weight: bold; }
@@ -13,100 +13,74 @@
     .bullet { fill: #f38ba8; font-weight: bold; }
     .prompt { fill: #a6e3a1; font-weight: bold; }
     .cmd { fill: #89b4fa; }
+    .env { fill: #f5c2e7; }
+    .str { fill: #a6e3a1; }
   </style>
 
-  <!-- Terminal Window -->
-  <rect width="860" height="1080" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
-  <path d="M 10 0 H 850 A 10 10 0 0 1 860 10 V 36 H 0 V 10 A 10 10 0 0 1 10 0 Z" fill="#181825"/>
-  <circle cx="22" cy="18" r="6" fill="#f38ba8"/>
-  <circle cx="42" cy="18" r="6" fill="#f9e2af"/>
-  <circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
-  <text x="275" y="23" class="term-text header-meta">MANPAGER="sh -c 'col -bx | bat -l man -p'"</text>
+  <!-- Terminal Canvas (No OS Window Chrome) -->
+  <rect width="860" height="1055" rx="8" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
 
   <!-- Command -->
-  <text x="24" y="64" class="term-text">
-    <tspan class="prompt">❯</tspan>
-    <tspan class="cmd"> man kforkernel</tspan>
-  </text>
+  <text x="24" y="34" class="term-text" xml:space="preserve"><tspan class="prompt">❯</tspan> <tspan class="env">MANPAGER</tspan><tspan class="body">=</tspan><tspan class="str">"sh -c 'col -bx | bat -l man -p'"</tspan> <tspan class="cmd">man</tspan> <tspan class="body">kforkernel</tspan></text>
 
   <!-- Man Header -->
-  <text x="24" y="96" class="term-text header-meta">KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</text>
+  <text x="24" y="68" class="term-text header-meta" xml:space="preserve">KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</text>
 
-  <!-- NAME -->
-  <text x="24" y="130" class="term-text section">NAME</text>
-  <text x="24" y="150" class="term-text body">
-    <tspan>       </tspan><tspan class="highlight">kforkernel</tspan><tspan> - Systems, Embedded, Linux &amp; Network Infrastructure Engineer</tspan>
-  </text>
+  <!-- NAME (0-space header, 7-space body) -->
+  <text x="24" y="104" class="term-text section">NAME</text>
+  <text x="24" y="124" class="term-text body" xml:space="preserve">       <tspan class="highlight">kforkernel</tspan> - Systems, Embedded, Linux &amp; Network Infrastructure Engineer</text>
 
-  <!-- SYNOPSIS -->
-  <text x="24" y="184" class="term-text section">SYNOPSIS</text>
-  <text x="24" y="204" class="term-text body">
-    <tspan>       </tspan><tspan class="highlight">kforkernel</tspan><tspan> [</tspan><tspan class="flag">--hire</tspan><tspan>] [</tspan><tspan class="flag">--sponge</tspan><tspan>] [</tspan><tspan class="flag">--education</tspan><tspan>] [</tspan><tspan class="flag">--location</tspan><tspan>]</tspan>
-  </text>
+  <!-- SYNOPSIS (0-space header, 7-space body) -->
+  <text x="24" y="160" class="term-text section">SYNOPSIS</text>
+  <text x="24" y="180" class="term-text body" xml:space="preserve">       <tspan class="highlight">kforkernel</tspan> [<tspan class="flag">--hire</tspan>] [<tspan class="flag">--sponge</tspan>] [<tspan class="flag">--education</tspan>] [<tspan class="flag">--location</tspan>]</text>
 
-  <!-- DESCRIPTION -->
-  <text x="24" y="238" class="term-text section">DESCRIPTION</text>
-  <text x="24" y="258" class="term-text body">
-    <tspan>       Motivated Systems Programmer with hands-on experience in </tspan><tspan class="highlight">C</tspan><tspan>, </tspan><tspan class="highlight">Rust</tspan><tspan>, Web Design,</tspan>
-  </text>
-  <text x="24" y="278" class="term-text body">       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
-  <text x="24" y="298" class="term-text body">       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
-  <text x="24" y="318" class="term-text body">       and low-level systems, backed by a strong interest in Linux administration and</text>
-  <text x="24" y="338" class="term-text body">       network engineering.</text>
+  <!-- DESCRIPTION (0-space header, 7-space body) -->
+  <text x="24" y="216" class="term-text section">DESCRIPTION</text>
+  <text x="24" y="236" class="term-text body" xml:space="preserve">       Motivated Systems Programmer with hands-on experience in <tspan class="highlight">C</tspan>, <tspan class="highlight">Rust</tspan>, Web Design,</text>
+  <text x="24" y="256" class="term-text body" xml:space="preserve">       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
+  <text x="24" y="276" class="term-text body" xml:space="preserve">       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
+  <text x="24" y="296" class="term-text body" xml:space="preserve">       and low-level systems, backed by a strong interest in Linux administration and</text>
+  <text x="24" y="316" class="term-text body" xml:space="preserve">       network engineering.</text>
 
-  <!-- OPTIONS -->
-  <text x="24" y="372" class="term-text section">OPTIONS</text>
+  <!-- OPTIONS (0-space header, 7-space flag, 14-space body) -->
+  <text x="24" y="352" class="term-text section">OPTIONS</text>
 
-  <text x="24" y="392" class="term-text flag">       --hire</text>
-  <text x="24" y="412" class="term-text body">              Available for full-time and part-time roles, internships, and</text>
-  <text x="24" y="432" class="term-text body">              apprenticeships across Systems Engineering, Embedded/Firmware, Linux</text>
-  <text x="24" y="452" class="term-text body">              Infrastructure, Networking, Systems Administration, Cybersecurity,</text>
-  <text x="24" y="472" class="term-text body">              IT/Tech Support and General IT positions.</text>
+  <text x="24" y="372" class="term-text flag" xml:space="preserve">       --hire</text>
+  <text x="24" y="392" class="term-text body" xml:space="preserve">              Available for full-time and part-time roles, internships, and</text>
+  <text x="24" y="412" class="term-text body" xml:space="preserve">              apprenticeships across Systems Engineering, Embedded/Firmware, Linux</text>
+  <text x="24" y="432" class="term-text body" xml:space="preserve">              Infrastructure, Networking, Systems Administration, Cybersecurity,</text>
+  <text x="24" y="452" class="term-text body" xml:space="preserve">              IT/Tech Support and General IT positions.</text>
 
-  <text x="24" y="502" class="term-text flag">       --sponge</text>
-  <text x="24" y="522" class="term-text body">              High-bandwidth junior engineer eager to absorb best practices from</text>
-  <text x="24" y="542" class="term-text body">              senior developers, sysadmins, and network engineers while tackling</text>
-  <text x="24" y="562" class="term-text body">              real production tickets.</text>
+  <text x="24" y="484" class="term-text flag" xml:space="preserve">       --sponge</text>
+  <text x="24" y="504" class="term-text body" xml:space="preserve">              High-bandwidth junior engineer eager to absorb best practices from</text>
+  <text x="24" y="524" class="term-text body" xml:space="preserve">              senior developers, sysadmins, and network engineers while tackling</text>
+  <text x="24" y="544" class="term-text body" xml:space="preserve">              real production tickets.</text>
 
-  <text x="24" y="592" class="term-text flag">       --education</text>
-  <text x="24" y="612" class="term-text body">
-    <tspan>              Holds diplomas in both </tspan><tspan class="highlight">Engineering</tspan><tspan> and </tspan><tspan class="highlight">Computing</tspan><tspan>, providing a formal</tspan>
-  </text>
-  <text x="24" y="632" class="term-text body">              foundation across hardware electronics, computer design, precision</text>
-  <text x="24" y="652" class="term-text body">              machining, and software development.</text>
+  <text x="24" y="576" class="term-text flag" xml:space="preserve">       --education</text>
+  <text x="24" y="596" class="term-text body" xml:space="preserve">              Holds diplomas in both <tspan class="highlight">Engineering</tspan> and <tspan class="highlight">Computing</tspan>, providing a formal</text>
+  <text x="24" y="616" class="term-text body" xml:space="preserve">              foundation across hardware electronics, computer design, precision</text>
+  <text x="24" y="636" class="term-text body" xml:space="preserve">              machining, and software development.</text>
 
-  <text x="24" y="682" class="term-text flag">       --location</text>
-  <text x="24" y="702" class="term-text body">
-    <tspan>              Based in </tspan><tspan class="highlight">London (UK)</tspan><tspan>, available for in-person, hybrid and remote jobs.</tspan>
-  </text>
+  <text x="24" y="668" class="term-text flag" xml:space="preserve">       --location</text>
+  <text x="24" y="688" class="term-text body" xml:space="preserve">              Based in <tspan class="highlight">London (UK)</tspan>, available for in-person, hybrid and remote jobs.</text>
 
-  <!-- KEY STRENGTHS -->
-  <text x="24" y="736" class="term-text section">KEY STRENGTHS</text>
-  <text x="24" y="756" class="term-text body">
-    <tspan>       </tspan><tspan class="bullet">*</tspan><tspan> Memory-safe &amp; low-level programming (</tspan><tspan class="highlight">Rust, C, C++</tspan><tspan>)</tspan>
-  </text>
-  <text x="24" y="776" class="term-text body">
-    <tspan>       </tspan><tspan class="bullet">*</tspan><tspan> Bare-metal firmware, </tspan><tspan class="highlight">MCUs</tspan><tspan>, and custom PCB/circuit design</tspan>
-  </text>
-  <text x="24" y="796" class="term-text body">
-    <tspan>       </tspan><tspan class="bullet">*</tspan><tspan> </tspan><tspan class="highlight">Linux</tspan><tspan> kernel internals, system administration &amp; hardening</tspan>
-  </text>
+  <!-- KEY STRENGTHS (0-space header, 7-space bullet + 3 spaces to 10-space text) -->
+  <text x="24" y="724" class="term-text section">KEY STRENGTHS</text>
+  <text x="24" y="744" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Memory-safe &amp; low-level programming (<tspan class="highlight">Rust, C, C++</tspan>)</text>
+  <text x="24" y="764" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Bare-metal firmware, <tspan class="highlight">MCUs</tspan>, and custom PCB/circuit design</text>
+  <text x="24" y="784" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   <tspan class="highlight">Linux</tspan> kernel internals, system administration &amp; hardening</text>
+  <text x="24" y="804" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Networking, TCP/IP, DNS, routing &amp; infrastructure</text>
+  <text x="24" y="824" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Embedded systems, electronics &amp; hardware debugging</text>
 
-  <text x="24" y="816" class="term-text body">
-    <tspan>       </tspan><tspan class="bullet">*</tspan><tspan> Networking, TCP/IP, DNS, routing &amp; infrastructure</tspan>
-  </text>
-  <text x="24" y="836" class="term-text body">
-    <tspan>       </tspan><tspan class="bullet">*</tspan><tspan> Embedded systems, electronics &amp; hardware debugging</tspan>
-  </text>
+  <!-- SEE ALSO (0-space header, 7-space body) -->
+  <text x="24" y="860" class="term-text section">SEE ALSO</text>
+  <text x="24" y="880" class="term-text body" xml:space="preserve">       <tspan class="highlight">github</tspan>(1), <tspan class="highlight">linkedin</tspan>(1), <tspan class="highlight">projects</tspan>(7)</text>
 
-  <!-- FOOTER -->
-  <text x="24" y="890" class="term-text header-meta">SEE ALSO</text>
-  <text x="24" y="910" class="term-text body">
-    <tspan class="highlight">github</tspan><tspan>(1), </tspan><tspan class="highlight">linkedin</tspan><tspan>(1), </tspan><tspan class="highlight">projects</tspan><tspan>(7)</tspan>
-  </text>
+  <!-- AUTHOR (0-space header, 7-space body) -->
+  <text x="24" y="916" class="term-text section">AUTHOR</text>
+  <text x="24" y="936" class="term-text body" xml:space="preserve">       kforkernel — London, UK</text>
 
-  <text x="24" y="964" class="term-text header-meta">AUTHOR</text>
-  <text x="24" y="984" class="term-text body">kforkernel — London, UK</text>
-
-  <text x="24" y="1040" class="term-text header-meta">KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</text>
+  <!-- Man Footer -->
+  <text x="24" y="984" class="term-text header-meta" xml:space="preserve">Candidate Manual                  December 2026                  KFORKERNEL(1)</text>
+  <text x="24" y="1024" class="term-text prompt" xml:space="preserve">❯ <tspan class="body">█</tspan></text>
 </svg>
