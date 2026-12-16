@@ -45,7 +45,7 @@
 
   <!-- ASCII Banner -->
   <g class="line d1" xml:space="preserve">
-    <text x="24" y="34" class="text banner"> _      __           _                   _ </text>
+    <text x="24" y="34" class="text banner"> _      __            _                        _ </text>
     <text x="24" y="52" class="text banner">| | __ / _| ___  _ __| | _____ _ __ _ __   ___| |</text>
     <text x="24" y="70" class="text banner">| |/ /| |_ / _ \| '__| |/ / _ \ '__| '_ \ / _ \ |</text>
     <text x="24" y="88" class="text banner">|   &lt; |  _| (_) | |  |   &lt;  __/ |  | | | |  __/ |</text>
