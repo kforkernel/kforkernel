@@ -1,5 +1,5 @@
 <div align="center">
-
+![Banner](assets/synthwave.svg)
 # `kforkernel@welcome:$ 👋`
 
 **Systems Programmer • OS & Kernel Enthusiast • Hardware Tinkerer**  
