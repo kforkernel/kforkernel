@@ -71,9 +71,7 @@
 </p>
 
 -->
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="kforkernel terminal profile" />
-</p>
+
 
 
 
@@ -82,35 +80,9 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F50000&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+fastfetch+--config+minimal" alt="Typing SVG" />
 </a>
 
-```text
-_     __            _                   _ 
-| | __/ _| ___  _ __| | _____ _ __ _ __ | |
-| |/ / |_ / _ \| '__| |/ / _ \ '__| '_ \| |
-|   <|  _| (_) | |  |   <  __/ |  | | | | |
-|_|\_\_|  \___/|_|  |_|\_\___|_|  |_| |_|_|
-
-[ ring 0 // bare-metal -> userspace ]
-
-
-       .--.          root@kforkernel
-      |    |         -----------------
-      |    |         LANGUAGES: Rust, C, C++, Python, Bash, HTML, CSS, SQL
-     //   \ \        OS:        Linux, FreeBSD, OpenBSD, Android, Windows (7/10/11), Cisco IOS
-    (|     | )       SYSADMIN:  RHCSA-level Linux Administration
-   /'\_   _/`\       KERNEL:    OS Development [IN PROGRESS]
-   \___)=(___/       NETWORK:   CCNA-level Networking & Protocols
-                     HARDWARE:  MCU Programming, Circuit Design & Prototyping
-                     Cybersecurity:  Pentesting and Security Practices
-
-root@kforkernel:~$ uname -a
-Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
-
-root@kforkernel:~$ ./whoami --verbose
-
-USER:       kforkernel
-ROLE:       Aspiring Systems Programmer | OSDev & Kernel Enthusiast | Hardware Tinkerer | Unix-Like Systems Enjoyer | Packet Chaser
-MISSION:    Understanding computing from raw binary up to userspace.
-```
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="kforkernel terminal profile" />
+</p>
 
 ---
 
