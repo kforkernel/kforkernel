@@ -1,100 +1,100 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 595" width="100%">
- <style>
- .bg { fill: #0d1117; rx: 8px; }
- .text {
- font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
- font-size: 14px;
- fill: #e6edf3;
- white-space: pre;
- }
- .prompt { fill: #7ee787; font-weight: bold; }
- .key { fill: #79c0ff; font-weight: bold; }
- .muted { fill: #8b949e; }
- .banner { fill: #a5d6ff; }
- .tux { fill: #d2a8ff; }
+  <style>
+    .bg { fill: #0d1117; rx: 8px; }
+    .text {
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+      font-size: 14px;
+      fill: #e6edf3;
+      white-space: pre;
+    }
+    .prompt { fill: #7ee787; font-weight: bold; }
+    .key { fill: #79c0ff; font-weight: bold; }
+    .muted { fill: #8b949e; }
+    .banner { fill: #a5d6ff; }
+    .tux { fill: #d2a8ff; }
 
- .line {
- opacity: 0;
- animation: fadeIn 0.35s ease-out forwards;
- }
- .d1 { animation-delay: 0.1s; }
- .d2 { animation-delay: 0.4s; }
- .d3 { animation-delay: 0.8s; }
- .d4 { animation-delay: 1.2s; }
- .d5 { animation-delay: 1.6s; }
- .d6 { animation-delay: 2.0s; }
- .d7 { animation-delay: 2.4s; }
+    .line {
+      opacity: 0;
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.4s; }
+    .d3 { animation-delay: 0.8s; }
+    .d4 { animation-delay: 1.2s; }
+    .d5 { animation-delay: 1.6s; }
+    .d6 { animation-delay: 2.0s; }
+    .d7 { animation-delay: 2.4s; }
 
- .cursor {
- fill: #7ee787;
- animation: blink 1s step-end infinite;
- }
+    .cursor {
+      fill: #7ee787;
+      animation: blink 1s step-end infinite;
+    }
 
- @keyframes fadeIn {
- from { opacity: 0; transform: translateY(3px); }
- to { opacity: 1; transform: translateY(0); }
- }
- @keyframes blink {
- 0%, 100% { opacity: 1; }
- 50% { opacity: 0; }
- }
- </style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
 
- <!-- Background -->
- <rect class="bg" width="920" height="595" stroke="#30363d" stroke-width="1"/>
+  <!-- Background -->
+  <rect class="bg" width="920" height="595" stroke="#30363d" stroke-width="1"/>
 
- <!-- ASCII Banner -->
- <g class="line d1" xml:space="preserve">
- <text x="24" y="34" class="text banner"> _ __ _ _ </text>
- <text x="24" y="52" class="text banner">| | __ / _| ___ _ __| | _____ _ __ _ __ ___| |</text>
- <text x="24" y="70" class="text banner">| |/ /| |_ / _ \| '__| |/ / _ \ '__| '_ \ / _ \ |</text>
- <text x="24" y="88" class="text banner">| &lt; | _| (_) | | | &lt; __/ | | | | | __/ |</text>
- <text x="24" y="106" class="text banner">|_|\_\|_| \___/|_| |_|\_\___|_| |_| |_|\___|_|</text>
- <text x="24" y="140" class="text muted">[ ring 0 // bare-metal -&gt; userspace ]</text>
- </g>
+  <!-- ASCII Banner -->
+  <g class="line d1" xml:space="preserve">
+    <text x="24" y="34" class="text banner"> _      __            _                        _ </text>
+    <text x="24" y="52" class="text banner">| | __ / _| ___  _ __| | _____ _ __ _ __   ___| |</text>
+    <text x="24" y="70" class="text banner">| |/ /| |_ / _ \| '__| |/ / _ \ '__| '_ \ / _ \ |</text>
+    <text x="24" y="88" class="text banner">|   &lt; |  _| (_) | |  |   &lt;  __/ |  | | | |  __/ |</text>
+    <text x="24" y="106" class="text banner">|_|\_\|_|  \___/|_|  |_|\_\___|_|  |_| |_|\___|_|</text>
+    <text x="24" y="140" class="text muted">[ ring 0 // bare-metal -&gt; userspace ]</text>
+  </g>
 
- <!-- Tux & Neofetch Info -->
- <g class="line d2" xml:space="preserve">
- <text x="58" y="190" class="text tux"> .--.</text>
- <text x="58" y="208" class="text tux"> | |</text>
- <text x="58" y="226" class="text tux"> | |</text>
- <text x="58" y="244" class="text tux"> // \ \</text>
- <text x="58" y="262" class="text tux">(| | )</text>
- <text x="58" y="280" class="text tux">/'\_ _/`\</text>
- <text x="58" y="298" class="text tux">\___)=(___/</text>
+  <!-- Tux & Neofetch Info -->
+  <g class="line d2" xml:space="preserve">
+    <text x="58" y="190" class="text tux">   .--.</text>
+    <text x="58" y="208" class="text tux">  |    |</text>
+    <text x="58" y="226" class="text tux">  |    |</text>
+    <text x="58" y="244" class="text tux"> //   \ \</text>
+    <text x="58" y="262" class="text tux">(|     | )</text>
+    <text x="58" y="280" class="text tux">/'\_   _/`\</text>
+    <text x="58" y="298" class="text tux">\___)=(___/</text>
 
- <text x="210" y="190" class="text prompt">root@kforkernel</text>
- <text x="210" y="208" class="text muted">---------------</text>
- <text x="210" y="226" class="text"><tspan class="key">LANGUAGES:</tspan> Rust, C, C++, Python, Bash, HTML, CSS, SQL</text>
- <text x="210" y="244" class="text"><tspan class="key">OS:</tspan> Linux, FreeBSD, OpenBSD, Android, Windows (7/10/11), Cisco IOS</text>
- <text x="210" y="262" class="text"><tspan class="key">SYSADMIN:</tspan> RHCSA-level Linux Administration</text>
- <text x="210" y="280" class="text"><tspan class="key">KERNEL:</tspan> OS Development [IN PROGRESS]</text>
- <text x="210" y="298" class="text"><tspan class="key">NETWORK:</tspan> CCNA-level Networking &amp; Protocols</text>
- <text x="210" y="316" class="text"><tspan class="key">HARDWARE:</tspan> MCU Programming, Circuit Design &amp; Prototyping</text>
- <text x="210" y="334" class="text"><tspan class="key">CYBERSECURITY:</tspan> Pentesting and Security Practices</text>
- </g>
+    <text x="210" y="190" class="text prompt">root@kforkernel</text>
+    <text x="210" y="208" class="text muted">---------------</text>
+    <text x="210" y="226" class="text"><tspan class="key">LANGUAGES:</tspan>     Rust, C, C++, Python, Bash, HTML, CSS, SQL</text>
+    <text x="210" y="244" class="text"><tspan class="key">OS:</tspan>            Linux, FreeBSD, OpenBSD, Android, Windows (7/10/11), Cisco IOS</text>
+    <text x="210" y="262" class="text"><tspan class="key">SYSADMIN:</tspan>      RHCSA-level Linux Administration</text>
+    <text x="210" y="280" class="text"><tspan class="key">KERNEL:</tspan>        OS Development [IN PROGRESS]</text>
+    <text x="210" y="298" class="text"><tspan class="key">NETWORK:</tspan>       CCNA-level Networking &amp; Protocols</text>
+    <text x="210" y="316" class="text"><tspan class="key">HARDWARE:</tspan>      MCU Programming, Circuit Design &amp; Prototyping</text>
+    <text x="210" y="334" class="text"><tspan class="key">CYBERSECURITY:</tspan> Pentesting and Security Practices</text>
+  </g>
 
- <!-- Command 1: uname -a -->
- <g class="line d3" xml:space="preserve">
- <text x="24" y="380" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> uname -a</text>
- </g>
- <g class="line d4" xml:space="preserve">
- <text x="24" y="400" class="text">Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux</text>
- </g>
+  <!-- Command 1: uname -a -->
+  <g class="line d3" xml:space="preserve">
+    <text x="24" y="380" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> uname -a</text>
+  </g>
+  <g class="line d4" xml:space="preserve">
+    <text x="24" y="400" class="text">Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux</text>
+  </g>
 
- <!-- Command 2: ./whoami -->
- <g class="line d5" xml:space="preserve">
- <text x="24" y="442" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> ./whoami --verbose</text>
- </g>
- <g class="line d6" xml:space="preserve">
- <text x="24" y="472" class="text"><tspan class="key">USER:</tspan> kforkernel</text>
- <text x="24" y="492" class="text"><tspan class="key">ROLE:</tspan> Aspiring Systems Programmer | OSDev &amp; Kernel Enthusiast | Hardware Tinkerer | Unix-like</text>
- <text x="24" y="512" class="text"><tspan class="key">MISSION:</tspan> Understanding computing from raw binary up to userspace.</text>
- </g>
+  <!-- Command 2: ./whoami -->
+  <g class="line d5" xml:space="preserve">
+    <text x="24" y="442" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> ./whoami --verbose</text>
+  </g>
+  <g class="line d6" xml:space="preserve">
+    <text x="24" y="472" class="text"><tspan class="key">USER:</tspan>     kforkernel</text>
+    <text x="24" y="492" class="text"><tspan class="key">ROLE:</tspan>     Aspiring Systems Programmer | OSDev &amp; Kernel Enthusiast | Hardware Tinkerer | Unix-like</text>
+    <text x="24" y="512" class="text"><tspan class="key">MISSION:</tspan>  Understanding computing from raw binary up to userspace.</text>
+  </g>
 
- <!-- Final Blinking Prompt -->
- <g class="line d7" xml:space="preserve">
- <text x="24" y="558" class="text"><tspan class="prompt">root@kforkernel:~$</tspan></text>
- <rect x="186" y="545" width="9" height="16" class="cursor"/>
- </g>
+  <!-- Final Blinking Prompt -->
+  <g class="line d7" xml:space="preserve">
+    <text x="24" y="558" class="text"><tspan class="prompt">root@kforkernel:~$</tspan></text>
+    <rect x="186" y="545" width="9" height="16" class="cursor"/>
+  </g>
 </svg>
