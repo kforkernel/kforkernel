@@ -8,6 +8,11 @@
 
 </div>
 
+<p align=center>
+  <a href="https://github-readme-insight-terminal-asci.vercel.app/">
+    <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=kforkernel&amp;theme=win98&amp;scale=1&amp;color=1" alt="ASCII avatar">
+  </a>
+</p>
 
 <br>
 
@@ -352,7 +357,7 @@ _connect:
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6800&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+sudo+dmesg+-T+%7C+tail+-n+5" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6800&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+sudo+dmesg+-T+%7C+tail+-n+7" alt="Typing SVG" />
 </a>
 
 ```text
@@ -367,12 +372,6 @@ _connect:
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F100F7&background=000000&vCenter=true&multiline=true&repeat=false&width=850&height=75&lines=root%40kforkernel%3A~%2F%24+sudo+poweroff+%26%26+sudo+rm+-rf+%2F+--no-preserve-root;root%40kforkernel%3A~%2F%24+%E2%96%88" alt="Typing SVG" />
 </a>
-
-<p align=center>
-  <a href="https://github-readme-insight-terminal-asci.vercel.app/">
-    <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=kforkernel&amp;theme=win98&amp;scale=1.5&amp;color=1" alt="ASCII avatar">
-  </a>
-</p>
 
 <p align=center>
   <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
