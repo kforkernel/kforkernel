@@ -1,0 +1,155 @@
+<svg width="860" height="1060" viewBox="0 0 860 1060" xmlns="http://w3.org">
+  <style>
+    .bg { fill: #1e1e2e; stroke: #313244; stroke-width: 1.5; rx: 10; }
+    .header-bar { fill: #181825; }
+    .dot-r { fill: #f38ba8; }
+    .dot-y { fill: #f9e2af; }
+    .dot-g { fill: #a6e3a1; }
+    
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+      font-size: 13.5px;
+      fill: #cdd6f4;
+      white-space: pre;
+    }
+
+    /* bat man-page syntax highlighting colors */
+    .cmd-prompt { fill: #a6e3a1; font-weight: bold; }
+    .cmd-text   { fill: #89b4fa; }
+    .man-head   { fill: #cba6f7; font-weight: bold; } /* Section headers (NAME, SYNOPSIS...) */
+    .man-flag   { fill: #fab387; font-weight: bold; } /* Flags (--hire, --sponge...) */
+    .man-bold   { fill: #f9e2af; font-weight: bold; } /* Highlights / Exit status */
+    .man-file   { fill: #94e2d5; text-decoration: underline; } /* File paths & man refs */
+    .man-bullet { fill: #f38ba8; font-weight: bold; }
+    .man-dim    { fill: #6c7086; }
+
+    /* One-shot terminal print animation (no loop) */
+    .line {
+      opacity: 0;
+      animation: termPrint 0.08s steps(1, end) forwards;
+    }
+
+    @keyframes termPrint {
+      to { opacity: 1; }
+    }
+
+    /* Staggered delays simulating fast terminal output */
+    .d1  { animation-delay: 0.10s; }
+    .d2  { animation-delay: 0.25s; }
+    .d3  { animation-delay: 0.32s; }
+    .d4  { animation-delay: 0.39s; }
+    .d5  { animation-delay: 0.46s; }
+    .d6  { animation-delay: 0.53s; }
+    .d7  { animation-delay: 0.60s; }
+    .d8  { animation-delay: 0.67s; }
+    .d9  { animation-delay: 0.74s; }
+    .d10 { animation-delay: 0.81s; }
+    .d11 { animation-delay: 0.88s; }
+    .d12 { animation-delay: 0.95s; }
+    .d13 { animation-delay: 1.02s; }
+    .d14 { animation-delay: 1.09s; }
+    .d15 { animation-delay: 1.16s; }
+    .d16 { animation-delay: 1.23s; }
+    .d17 { animation-delay: 1.30s; }
+    .d18 { animation-delay: 1.37s; }
+    .d19 { animation-delay: 1.44s; }
+    .d20 { animation-delay: 1.51s; }
+    .d21 { animation-delay: 1.58s; }
+    .d22 { animation-delay: 1.65s; }
+    .d23 { animation-delay: 1.72s; }
+    .d24 { animation-delay: 1.79s; }
+    .d25 { animation-delay: 1.86s; }
+    .d26 { animation-delay: 1.93s; }
+    .d27 { animation-delay: 2.00s; }
+    .d28 { animation-delay: 2.07s; }
+    .d29 { animation-delay: 2.14s; }
+    .d30 { animation-delay: 2.21s; }
+    .d31 { animation-delay: 2.28s; }
+    .d32 { animation-delay: 2.35s; }
+    .d33 { animation-delay: 2.42s; }
+    .d34 { animation-delay: 2.49s; }
+    .d35 { animation-delay: 2.56s; }
+    .d36 { animation-delay: 2.63s; }
+    .d37 { animation-delay: 2.70s; }
+    .d38 { animation-delay: 2.77s; }
+    .d39 { animation-delay: 2.84s; }
+    .d40 { animation-delay: 2.91s; }
+    .d41 { animation-delay: 2.98s; }
+    .d42 { animation-delay: 3.05s; }
+    .d43 { animation-delay: 3.12s; }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect width="860" height="1060" class="bg" />
+  <path d="M 10 0 H 850 A 10 10 0 0 1 860 10 V 36 H 0 V 10 A 10 10 0 0 1 10 0 Z" class="header-bar" />
+  <circle cx="22" cy="18" r="6" class="dot-r" />
+  <circle cx="42" cy="18" r="6" class="dot-y" />
+  <circle cx="62" cy="18" r="6" class="dot-g" />
+  <text x="360" y="23" class="man-dim">MANPAGER="sh -c 'col -bx | bat -l man -p'"</text>
+
+  <!-- Command Prompt -->
+  <text x="24" y="64" class="line d1"><tspan class="cmd-prompt">❯</tspan> <tspan class="cmd-text">man kforkernel</tspan></text>
+
+  <!-- Man Header -->
+  <text x="24" y="96" class="line d2"><tspan class="man-dim">KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</tspan></text>
+
+  <!-- NAME -->
+  <text x="24" y="130" class="line d3"><tspan class="man-head">NAME</tspan></text>
+  <text x="24" y="150" class="line d4">       <tspan class="man-bold">kforkernel</tspan> - Systems, Embedded, Linux &amp; Network Infrastructure Engineer</text>
+
+  <!-- SYNOPSIS -->
+  <text x="24" y="184" class="line d5"><tspan class="man-head">SYNOPSIS</tspan></text>
+  <text x="24" y="204" class="line d6">       <tspan class="man-bold">kforkernel</tspan> [<tspan class="man-flag">--hire</tspan>] [<tspan class="man-flag">--sponge</tspan>] [<tspan class="man-flag">--education</tspan>] [<tspan class="man-flag">--location</tspan>]</text>
+
+  <!-- DESCRIPTION -->
+  <text x="24" y="238" class="line d7"><tspan class="man-head">DESCRIPTION</tspan></text>
+  <text x="24" y="258" class="line d8">       Motivated Systems Programmer with hands-on experience in <tspan class="man-bold">C</tspan>, <tspan class="man-bold">Rust</tspan>, Web Design,</text>
+  <text x="24" y="278" class="line d9">       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
+  <text x="24" y="298" class="line d10">       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
+  <text x="24" y="318" class="line d11">       and low-level systems, backed by a strong interest in Linux administration and</text>
+  <text x="24" y="338" class="line d12">       network engineering.</text>
+
+  <!-- OPTIONS -->
+  <text x="24" y="372" class="line d13"><tspan class="man-head">OPTIONS</tspan></text>
+  
+  <text x="24" y="392" class="line d14">       <tspan class="man-flag">--hire</tspan></text>
+  <text x="24" y="412" class="line d15">              Available for full-time and part-time roles, internships, and</text>
+  <text x="24" y="432" class="line d16">              apprenticeships across Systems Engineering, Embedded/Firmware, Linux</text>
+  <text x="24" y="452" class="line d17">              Infrastructure, Networking, Systems Administration, Cybersecurity,</text>
+  <text x="24" y="472" class="line d18">              IT/Tech Support and General IT positions.</text>
+
+  <text x="24" y="502" class="line d19">       <tspan class="man-flag">--sponge</tspan></text>
+  <text x="24" y="522" class="line d20">              High-bandwidth junior engineer eager to absorb best practices from</text>
+  <text x="24" y="542" class="line d21">              senior developers, sysadmins, and network engineers while tackling</text>
+  <text x="24" y="562" class="line d22">              real production tickets.</text>
+
+  <text x="24" y="592" class="line d23">       <tspan class="man-flag">--education</tspan></text>
+  <text x="24" y="612" class="line d24">              Holds diplomas in both <tspan class="man-bold">Engineering</tspan> and <tspan class="man-bold">Computing</tspan>, providing a formal</text>
+  <text x="24" y="632" class="line d25">              foundation across hardware electronics, computer design, precision</text>
+  <text x="24" y="652" class="line d26">              machining, and software development.</text>
+
+  <text x="24" y="682" class="line d27">       <tspan class="man-flag">--location</tspan></text>
+  <text x="24" y="702" class="line d28">              Based in <tspan class="man-bold">London (UK)</tspan>, available for in-person, hybrid and remote jobs.</text>
+
+  <!-- KEY STRENGTHS -->
+  <text x="24" y="736" class="line d29"><tspan class="man-head">KEY STRENGTHS</tspan></text>
+  <text x="24" y="756" class="line d30">       <tspan class="man-bullet">*</tspan> Memory-safe &amp; low-level programming (<tspan class="man-bold">Rust, C, C++</tspan>)</text>
+  <text x="24" y="776" class="line d31">       <tspan class="man-bullet">*</tspan> Linux system administration (<tspan class="man-bold">RHCSA-level</tspan>) &amp; networking (<tspan class="man-bold">CCNA-level</tspan>)</text>
+  <text x="24" y="796" class="line d32">       <tspan class="man-bullet">*</tspan> Microcontroller firmware, debugging, and hardware prototyping</text>
+  <text x="24" y="816" class="line d33">       <tspan class="man-bullet">*</tspan> Self-directed problem solver who reads specs and datasheets</text>
+  <text x="24" y="836" class="line d34">       <tspan class="man-bullet">*</tspan> Strong passion for IT and learning new things</text>
+  <text x="24" y="856" class="line d35">       <tspan class="man-bullet">*</tspan> Technical curiosity and creativity, constantly building and exploring</text>
+  <text x="24" y="876" class="line d36">       <tspan class="man-bullet">*</tspan> Can work under pressure and in limited time constraints</text>
+  <text x="24" y="896" class="line d37">       <tspan class="man-bullet">*</tspan> Problem isolation and analytical thinking</text>
+
+  <!-- FILES -->
+  <text x="24" y="930" class="line d38"><tspan class="man-head">FILES</tspan></text>
+  <text x="24" y="950" class="line d39">       <tspan class="man-file">~/projects/roadmap.c</tspan> — Source-level overview of active systems and Linux builds.</text>
+  <text x="24" y="970" class="line d40">       <tspan class="man-file">~/arch/x86_64/contact.asm</tspan> — Direct contact handles for recruiters &amp; hiring teams.</text>
+
+  <!-- EXIT STATUS & SEE ALSO -->
+  <text x="24" y="1004" class="line d41"><tspan class="man-head">EXIT STATUS</tspan></text>
+  <text x="24" y="1024" class="line d42">       <tspan class="man-bold">0</tspan>      Ready to onboard and ship production code and administer systems.</text>
+
+  <text x="24" y="1048" class="line d43"><tspan class="man-head">SEE ALSO</tspan>   <tspan class="man-file">focus(2)</tspan>, <tspan class="man-file">roadmap.c(3)</tspan>, <tspan class="man-file">contact.asm(5)</tspan></text>
+</svg>
