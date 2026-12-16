@@ -18,7 +18,7 @@ jobs:
         with:
           style: contrib-galaxy
           user: ${{ github.repository_owner }} # Required for contrib styles
-          palette: ice # Optional: green, halloween, ice, neon
+          palette: neon # Optional: green, halloween, ice, neon
           output-dir: assets
       - name: Commit generated SVG
         run: |
