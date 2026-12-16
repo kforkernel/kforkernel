@@ -17,6 +17,7 @@ jobs:
         id: svg
         with:
           style: orbit
+          theme: sunset
           name: "Hi, I'm kforkernel 👋"
           lines: |
             Systems Programmer • OS & Kernel Enthusiast • Hardware Tinkerer
@@ -30,6 +31,17 @@ jobs:
             Bash
             HTML
             CSS
+            Docker
+            Arduino
+            Python
+            SQL
+            Cisco IOS
+            VMWare
+            VirtualBox
+            QEMU
+            KVM
+            Libvirt
+            Cloudflare
           output-dir: assets
       - name: Commit generated SVG
         run: |
