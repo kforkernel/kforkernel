@@ -207,68 +207,8 @@ int main(void){
   <img src="./assets/manpage.svg" alt="kforkernel(1) man page" width="100%" />
 </p>
 
+<img src="./assets/contrib-galaxy.svg" alt="Contribution Galaxy" width="100%" />
 
-<!--
-```text
-KFORKERNEL(1)               Candidate Manual               KFORKERNEL(1)
-
-NAME
-       kforkernel - Systems, Embedded, Linux & Network Infrastructure Engineer
-
-SYNOPSIS
-       kforkernel [--hire] [--sponge] [--education] [--location]
-
-DESCRIPTION
-       Motivated Systems Programmer with hands-on experience in C, Rust, Web Design,
-       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware Programming.
-       Eager to dive deeper into embedded/MCU development, OS kernels, and low-level systems,
-       backed by a strong interest in Linux administration and network engineering.
-
-OPTIONS
-       --hire
-              Available for full-time and part-time roles, internships,
-              and apprenticeships across Systems Engineering, Embedded/
-              Firmware, Linux Infrastructure, Networking, Systems
-              Administration, Cybersecurity, IT/Tech Support
-              and General IT positions.
-
-       --sponge
-              High-bandwidth junior engineer eager to absorb best practices
-              from senior developers, sysadmins, and network engineers while
-              tackling real production tickets.
-
-       --education
-              Holds diplomas in both Engineering and Computing, providing a
-              formal foundation across hardware electronics, computer design,
-              precision machining, and software development.
-
-       --location
-              Based in London (UK), available for in person, hybrid and remote jobs.
-
-KEY STRENGTHS
-       * Memory-safe & low-level programming (Rust, C, C++)
-       * Linux system administration (RHCSA-level) & networking (CCNA-level)
-       * Microcontroller firmware, debugging, and hardware prototyping
-       * Self-directed problem solver who reads specs and datasheets
-       * Strong passion for IT and learning new things
-       * Technical curiosity and creativity, constantly building and exploring new tools
-       * Can work under pressure and in limited time constraints
-       * Problem isolation and analytical thinking 
-
-FILES
-       ~/projects/roadmap.c
-              Source-level overview of active systems and Linux builds.
-
-       ~/arch/x86_64/contact.asm
-              Direct contact handles for recruiters and hiring teams.
-
-EXIT STATUS
-       0      Ready to onboard and ship production code and administer systems.
-
-SEE ALSO
-       focus(2), roadmap.c(3), contact.asm(5)
-```
-u-->
 ---
 
 <a name="contact"></a>
