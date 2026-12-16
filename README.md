@@ -3,10 +3,10 @@
 </div>
 
 <p align="center">
-  <a href="#contact">Contact Information</a>
+  <a href="#contact">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=435&height=35&lines=%24+.%2Fcontact.sh+--jump" alt="Contact Information" />
+  </a>
 </p>
-
-
 
 <br>
 
