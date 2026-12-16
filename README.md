@@ -1,3 +1,15 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    <img src="https://shields.io⚠_SYSTEM_NOTICE-BEST_VIEWED_IN_DARK_MODE-111111?style=for-the-badge&labelColor=FFE600" alt="Best viewed in dark mode">
+  </picture>
+</p>
+
+> [!TIP]
+> **Display Notice:** This profile is designed for **Dark Mode** (`Settings → Appearance → Dark default`).
+
+
+
 <div align="center">
 <p align="center"><img src="assets/orbit.svg" alt="Banner" width="100%"/></p>
 </div>
