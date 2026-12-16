@@ -13,6 +13,7 @@
     .path { fill: #89dceb; font-style: italic; }
     .bullet { fill: #f38ba8; font-weight: bold; }
     .prompt { fill: #a6e3a1; font-weight: bold; }
+    .prompt-path { fill: #89b4fa; font-weight: bold; }
     .cursor {
       fill: #cdd6f4;
       animation: blink 1.1s steps(1, end) infinite;
@@ -102,5 +103,5 @@
   <text x="24" y="1202" class="term-text header-meta" xml:space="preserve">Candidate Manual                  December 2026                  KFORKERNEL(1)</text>
 
   <!-- Final Prompt with Blinking Cursor -->
-  <text x="24" y="1250" class="term-text prompt" xml:space="preserve">❯ <tspan class="cursor">█</tspan></text>
+  <text x="24" y="1250" class="term-text" xml:space="preserve"><tspan class="prompt">root@kforkernel</tspan><tspan class="body">:</tspan><tspan class="prompt-path">~</tspan><tspan class="body">$ </tspan><tspan class="cursor">█</tspan></text>
 </svg>
