@@ -75,6 +75,9 @@
 
 ---
 
+> [!NOTE]
+> **Looking for my projects?** 👉 [**Click here to view all my repositories & code**](https://github.com/kforkernel?tab=repositories)
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000FF5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%24+cat+~%2Fprojects%2Froadmap.c" alt="Typing SVG" />
 </a>
 
