@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1295" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1355" width="100%">
   <style>
     .term-text {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -27,7 +27,7 @@
   </style>
 
   <!-- Terminal Canvas (No OS Window Chrome) -->
-  <rect width="860" height="1295" rx="8" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
+  <rect width="860" height="1355" rx="8" fill="#1e1e2e" stroke="#313244" stroke-width="1.5"/>
 
   <!-- Command -->
   <text x="24" y="34" class="term-text" xml:space="preserve"><tspan class="prompt">❯</tspan> <tspan class="env">MANPAGER</tspan><tspan class="body">=</tspan><tspan class="str">"sh -c 'col -bx | bat -l man -p'"</tspan> <tspan class="cmd">man</tspan> <tspan class="body">kforkernel</tspan></text>
@@ -76,34 +76,37 @@
   <!-- KEY STRENGTHS -->
   <text x="24" y="724" class="term-text section">KEY STRENGTHS</text>
   <text x="24" y="744" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Memory-safe &amp; low-level programming (Rust, C, C++)</text>
-  <text x="24" y="764" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Bare-metal firmware, MCUs, and custom PCB/circuit design</text>
-  <text x="24" y="784" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Linux kernel internals, system administration &amp; hardening</text>
-  <text x="24" y="804" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Networking, TCP/IP, DNS, routing &amp; infrastructure</text>
-  <text x="24" y="824" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Embedded systems, electronics &amp; hardware debugging</text>
+  <text x="24" y="764" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Linux system administration (RHCSA-level) &amp; networking (CCNA-level)</text>
+  <text x="24" y="784" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Microcontroller firmware, debugging, and hardware prototyping</text>
+  <text x="24" y="804" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Self-directed problem solver who reads specs and datasheets</text>
+  <text x="24" y="824" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Strong passion for IT and learning new things</text>
+  <text x="24" y="844" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Technical curiosity and creativity, constantly building and exploring new tools</text>
+  <text x="24" y="864" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Can work under pressure and in limited time constraints</text>
+  <text x="24" y="884" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Problem isolation and analytical thinking</text>
 
   <!-- FILES -->
-  <text x="24" y="860" class="term-text section">FILES</text>
-  <text x="24" y="880" class="term-text path" xml:space="preserve">       ~/projects/roadmap.c</text>
-  <text x="24" y="900" class="term-text body" xml:space="preserve">              Source-level overview of active systems and Linux builds.</text>
+  <text x="24" y="920" class="term-text section">FILES</text>
+  <text x="24" y="940" class="term-text path" xml:space="preserve">       ~/projects/roadmap.c</text>
+  <text x="24" y="960" class="term-text body" xml:space="preserve">              Source-level overview of active systems and Linux builds.</text>
 
-  <text x="24" y="932" class="term-text path" xml:space="preserve">       ~/arch/x86_64/contact.asm</text>
-  <text x="24" y="952" class="term-text body" xml:space="preserve">              Direct contact handles for recruiters and hiring teams.</text>
+  <text x="24" y="992" class="term-text path" xml:space="preserve">       ~/arch/x86_64/contact.asm</text>
+  <text x="24" y="1012" class="term-text body" xml:space="preserve">              Direct contact handles for recruiters and hiring teams.</text>
 
   <!-- EXIT STATUS -->
-  <text x="24" y="988" class="term-text section">EXIT STATUS</text>
-  <text x="24" y="1008" class="term-text body" xml:space="preserve">       <tspan class="flag">0</tspan>      Ready to onboard and ship production code and administer systems.</text>
+  <text x="24" y="1048" class="term-text section">EXIT STATUS</text>
+  <text x="24" y="1068" class="term-text body" xml:space="preserve">       <tspan class="flag">0</tspan>      Ready to onboard and ship production code and administer systems.</text>
 
   <!-- SEE ALSO -->
-  <text x="24" y="1044" class="term-text section">SEE ALSO</text>
-  <text x="24" y="1064" class="term-text body" xml:space="preserve">       <tspan class="highlight">focus</tspan>(2), <tspan class="highlight">roadmap.c</tspan>(3), <tspan class="highlight">contact.asm</tspan>(5)</text>
+  <text x="24" y="1104" class="term-text section">SEE ALSO</text>
+  <text x="24" y="1124" class="term-text body" xml:space="preserve">       <tspan class="highlight">focus</tspan>(2), <tspan class="highlight">roadmap.c</tspan>(3), <tspan class="highlight">contact.asm</tspan>(5)</text>
 
   <!-- AUTHOR -->
-  <text x="24" y="1100" class="term-text section">AUTHOR</text>
-  <text x="24" y="1120" class="term-text body" xml:space="preserve">       kforkernel — London, UK</text>
+  <text x="24" y="1160" class="term-text section">AUTHOR</text>
+  <text x="24" y="1180" class="term-text body" xml:space="preserve">       kforkernel — London, UK</text>
 
   <!-- Man Footer -->
-  <text x="24" y="1176" class="term-text header-meta" xml:space="preserve">Candidate Manual                  December 2026                  KFORKERNEL(1)</text>
+  <text x="24" y="1236" class="term-text header-meta" xml:space="preserve">Candidate Manual                  December 2026                  KFORKERNEL(1)</text>
 
   <!-- Final Prompt with Blinking Cursor -->
-  <text x="24" y="1224" class="term-text prompt" xml:space="preserve">❯ <tspan class="cursor">█</tspan></text>
+  <text x="24" y="1284" class="term-text prompt" xml:space="preserve">❯ <tspan class="cursor">█</tspan></text>
 </svg>
