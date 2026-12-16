@@ -56,8 +56,8 @@
   <!-- Tux & Neofetch Info -->
   <g class="line d2" xml:space="preserve">
     <text x="58" y="190" class="text tux">   .--.</text>
-    <text x="58" y="208" class="text tux">  |o_o |</text>
-    <text x="58" y="226" class="text tux">  |:_/ |</text>
+    <text x="58" y="208" class="text tux">  |    |</text>
+    <text x="58" y="226" class="text tux">  |    |</text>
     <text x="58" y="244" class="text tux"> //   \ \</text>
     <text x="58" y="262" class="text tux">(|     | )</text>
     <text x="58" y="280" class="text tux">/'\_   _/`\</text>
