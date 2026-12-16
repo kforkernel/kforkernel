@@ -81,7 +81,7 @@
 </a>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="kforkernel terminal profile" />
+  <img src="assets/terminal.svg" width="100%" alt="kforkernel terminal profile"/>
 </p>
 
 ---
