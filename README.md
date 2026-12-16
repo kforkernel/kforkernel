@@ -1,14 +1,12 @@
 <div align="center">
 <p align="center"><img src="assets/orbit.svg" alt="Banner" width="100%"/></p>
-[Contact Information](#contact)
-
 </div>
 
-<p align=center>
-  <a href="https://github-readme-insight-terminal-asci.vercel.app/">
-    <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=kforkernel&amp;theme=win98&amp;scale=1&amp;color=1" alt="ASCII avatar">
-  </a>
+<p align="center">
+  <a href="#contact">Contact Information</a>
 </p>
+
+
 
 <br>
 
@@ -67,24 +65,6 @@
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+which+focus" alt="Typing SVG" />
-</a>
-> Focused on **systems administration**, **network engineering**, **operating system development** and **low-level systems programming**—building software close to the metal, understanding kernel internals, configuring and designing networks, maintaining server operations and bridging the gap between hardware and code.
-
-```text
-
-       |  |  |  |  |  |  |  |
-     .------------------------.
-   --|   [ KERNEL RING 0 ]    |--
-   --|   ARCH:   x86_64/ARM   |--
-   --|   MEM:    MMU / Paging |--
-   --|   MODE:   Bare-Metal   |--
-     '------------------------'
-       |  |  |  |  |  |  |  |
-```
-
----
-
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000FF5&background=000000&vCenter=true&width=650&lines=root%40kforkernel%3A~%2F%24+cat+~%2Fprojects%2Froadmap.c" alt="Typing SVG" />
 </a>
 
@@ -102,12 +82,6 @@
 
 #define ARCH "x86_64 / AVR / ARM"
 #define ARE_WE_GO true
-#define CAP_OS_DEV      (1ULL << 0)
-#define CAP_EMBEDDED    (1ULL << 1)
-#define CAP_NETWORKING  (1ULL << 2)
-#define CAP_SYSADMIN    (1ULL << 3)
-#define CAP_ASM         (1ULL << 4)
-
 
 typedef enum{
     STATE_DONE,
@@ -137,9 +111,6 @@ typedef struct{
 
 int main(void){
     uint8_t days_without_accident = 0;
-    uint64_t capabilities = CAP_OS_DEV | CAP_EMBEDDED | CAP_NETWORKING | CAP_SYSADMIN | CAP_ASM;
-
-    printf("Capabilities mask: 0x%016" PRIX64 "\n", capabilities);
 
     /* ##################################################################################### *
      * #                        MY PROJECTS BELOW IN C-STYLE SYNTAX                        # *
@@ -212,23 +183,14 @@ int main(void){
     };
 
     if (ARE_WE_GO){
-      printf("Loaded %zu projects and %zu upcoming targets on %s.\n",
-             sizeof(projects) / sizeof(projects[0]),
-             sizeof(upcoming) / sizeof(upcoming[0]),
-             ARCH);
+        printf("Loaded %zu projects and %zu upcoming targets on %s.\n",
+            sizeof(projects) / sizeof(projects[0]),
+            sizeof(upcoming) / sizeof(upcoming[0]),
+            ARCH);
+            return 0;
     }
 
-    if (days_without_accident > 0){
-        printf("Whoo, %" PRIu8 " days without accidents!\n", days_without_accident);
-        kernel_party(days_without_accident);
-        return 0;
-    }
-
-    else{
-        printf("0 days without accidents — back to the drawing board!\n");
-        kernel_drawing_board();
-        return 1;
-    }
+    return 1;
 }
 
 ```
