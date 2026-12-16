@@ -1,0 +1,53 @@
+<svg width="850" height="220" viewBox="0 0 850 220" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #050505; stroke: #222; stroke-width: 1.5; rx: 8; }
+    .ascii {
+      font-family: 'Fira Code', monospace;
+      font-size: 14px;
+      fill: #FF6800;
+      white-space: pre;
+      animation: pulse 3s infinite alternate;
+    }
+    .quote {
+      font-family: 'Fira Code', monospace;
+      font-size: 13px;
+      fill: #F100F7;
+      opacity: 0;
+      animation: fadeIn 1.5s ease-in forwards 0.8s;
+    }
+    .cursor {
+      fill: #39FF14;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes pulse {
+      0% { filter: drop-shadow(0 0 2px #FF6800); }
+      100% { filter: drop-shadow(0 0 8px #FF6800); }
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <rect class="bg" x="2" y="2" width="846" height="216" />
+  
+  <!-- Window Dots -->
+  <circle cx="20" cy="18" r="5" fill="#FF3131" />
+  <circle cx="38" cy="18" r="5" fill="#FFD300" />
+  <circle cx="56" cy="18" r="5" fill="#39FF14" />
+
+  <text class="ascii" x="425" y="55" text-anchor="middle" xml:space="preserve">
+   ____  _   _ ____   ___    ______   _______ 
+  / ___|| | | |  _ \ / _ \  | __ ) \ / / ____|
+  \___ \| | | | | | | | | | |  _ \\ V /|  _|  
+   ___) | |_| | |_| | |_| | | |_) || | | |___ 
+  |____/ \___/|____/ \___/  |____/ |_| |_____|
+  </text>
+
+  <text class="quote" x="425" y="175" text-anchor="middle">
+    "Some motivating quote or something" — kforkernel ...probably
+  </text>
+  <rect class="cursor" x="675" y="163" width="8" height="15" />
+</svg>
