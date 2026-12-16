@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kernel panic - not syncing</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #000000;
+      color: #d4d4d4;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 14px;
+      line-height: 1.35;
+      padding: 20px;
+      overflow: hidden;
+      user-select: none;
+      cursor: none;
+    }
+    .red { color: #ff3333; font-weight: bold; }
+    .yellow { color: #ffcc00; }
+    .dim { color: #777777; }
+    .cursor {
+      display: inline-block;
+      width: 9px;
+      height: 16px;
+      background-color: #d4d4d4;
+      animation: blink 0.8s infinite;
+      vertical-align: middle;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    #hint {
+      position: fixed;
+      bottom: 12px;
+      right: 16px;
+      color: #333333;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body onclick="goFullscreen()">
+<pre>
+[    0.000000] Linux version 6.12.0-kforkernel (gcc 14.2.0) #1 SMP PREEMPT_DYNAMIC
+[    0.142819] Command line: BOOT_IMAGE=/vmlinuz-linux root=/dev/nvme0n1p2 ro quiet
+[    1.894012] systemd[1]: Starting User Session for unauthorized_guest...
+[    2.004190] <span class="yellow">audit: type=1100 msg=audit(1734385920.112:84): user=guest op=sudo_root res=failed</span>
+[    2.004881] <span class="red">BUG: unable to handle page fault for address: 0000000000000000</span>
+[    2.004885] #PF: supervisor read access in kernel mode
+[    2.004888] #PF: error_code(0x0000) - not-present page
+[    2.004891] PGD 0 P4D 0 
+[    2.004895] Oops: 0000 [#1] PREEMPT SMP NOPTI
+[    2.004901] CPU: 0 PID: 1337 Comm: kforkernel-sec Tainted: G           OE      6.12.0
+[    2.004908] RIP: 0010:verify_root_permissions+0x42/0x90
+[    2.004914] RSP: 0018:ffffc90000413e20 EFLAGS: 00010246
+[    2.004919] RAX: 0000000000000000 RBX: ffff888104a2c000 RCX: 0000000000000000
+[    2.004924] RDX: 00000000deadbeef RSI: ffffffff82401920 RDI: 0000000000000000
+[    2.004930] Call Trace:
+[    2.004933]  &lt;TASK&gt;
+[    2.004936]  ? __die+0x23/0x70
+[    2.004940]  ? page_fault_oops+0x171/0x4a0
+[    2.004944]  ? exc_page_fault+0x7f/0x180
+[    2.004948]  ? asm_exc_page_fault+0x26/0x30
+[    2.004952]  ? deny_linked_in_access+0x19/0x40
+[    2.004956]  do_syscall_64+0x5d/0x170
+[    2.004960]  entry_SYSCALL_64_after_hwframe+0x6e/0xd8
+[    2.004964]  &lt;/TASK&gt;
+[    2.004970] <span class="red">Kernel panic - not syncing: Fatal exception: UNAUTHORIZED ROOT ACCESS</span>
+[    2.004975] CPU: 0 PID: 1337 Comm: kforkernel-sec Tainted: G           OE      6.12.0
+[    2.004981] Hardware name: KFORKERNEL-MAINFRAME/v1.0, BIOS 1.0 12/17/2026
+[    2.004988] <span class="red">---[ end Kernel panic - not syncing: Attempted to kill init! exitcode=0x0000000b ]---</span>
+
+<span class="dim">System halted. Connection terminated by remote host.</span> <span class="cursor"></span>
+</pre>
+
+<div id="hint">press ESC or click back to return</div>
+
+<script>
+  function goFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(() => {});
+    }
+  }
+  window.onload = () => {
+    goFullscreen();
+  };
+</script>
+</body>
+</html>
