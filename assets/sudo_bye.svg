@@ -1,75 +1,280 @@
-<svg width="850" height="310" viewBox="0 0 850 310" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="850"
+     height="440"
+     viewBox="0 0 850 440"
+     preserveAspectRatio="xMidYMid meet">
+
   <style>
-    .bg { fill: #050505; stroke: #222222; stroke-width: 1.5; rx: 8; }
-    .header-text { font-family: 'Fira Code', monospace; font-size: 12px; fill: #666666; }
-    .log {
-      font-family: 'Fira Code', monospace;
-      font-size: 12px;
-      fill: #888888;
-      opacity: 0;
+    .bg {
+      fill: #050505;
+      stroke: #222222;
+      stroke-width: 1.5;
     }
-    .log-warn { fill: #FF6800; }
-    .log-1 { animation: reveal 0.4s forwards 0.2s; }
-    .log-2 { animation: reveal 0.4s forwards 0.7s; }
-    .log-3 { animation: reveal 0.4s forwards 1.2s; }
-    
+
+    .header-bg { fill: #0A0A0A; }
+
+    .header-text {
+      font-family: monospace;
+      font-size: 12px;
+      fill: #666666;
+    }
+
+    .mono {
+      font-family: monospace;
+      font-size: 12.5px;
+    }
+
+    .gray { fill: #6E7681; }
+    .white { fill: #E6EDF3; }
+    .green { fill: #39FF14; }
+    .orange { fill: #FF6800; }
+    .magenta { fill: #F100F7; }
+    .cyan { fill: #00F0FF; }
+    .red { fill: #FF3131; }
+
+    .terminal-stream {
+      animation:
+        scrollTerminal 16s ease-in-out infinite,
+        masterFade 16s linear infinite;
+    }
+
+    .cmd1-mask {
+      animation: typeCmd1 16s steps(26, end) infinite;
+    }
+
+    .cmd2-mask {
+      animation: typeCmd2 16s steps(10, end) infinite;
+    }
+
+    .dmesg-out {
+      opacity: 0;
+      animation: showDmesg 16s linear infinite;
+    }
+
     .ascii {
-      font-family: 'Fira Code', monospace;
+      font-family: monospace;
       font-size: 14px;
       fill: #FF6800;
       white-space: pre;
       opacity: 0;
-      animation: reveal 0.5s forwards 1.7s, neonPulse 2.5s infinite alternate 2.2s;
+      animation:
+        showAscii 16s linear infinite,
+        neonPulse 2.5s infinite alternate;
     }
+
     .quote {
-      font-family: 'Fira Code', monospace;
+      font-family: monospace;
       font-size: 13px;
       fill: #F100F7;
       opacity: 0;
-      animation: reveal 1s ease-in forwards 2.3s;
-    }
-    .cursor {
-      fill: #39FF14;
-      opacity: 0;
-      animation: reveal 0.1s forwards 2.8s, blink 1s step-end infinite 2.8s;
+      animation: showQuote 16s linear infinite;
     }
 
-    @keyframes reveal {
-      to { opacity: 1; }
+    .prompt2 {
+      opacity: 0;
+      animation: showPrompt2 16s linear infinite;
     }
+
+    .sd-1  { opacity: 0; animation: sd1 16s linear infinite; }
+    .sd-2  { opacity: 0; animation: sd2 16s linear infinite; }
+    .sd-3  { opacity: 0; animation: sd3 16s linear infinite; }
+    .sd-4  { opacity: 0; animation: sd4 16s linear infinite; }
+    .sd-5  { opacity: 0; animation: sd5 16s linear infinite; }
+    .sd-6  { opacity: 0; animation: sd6 16s linear infinite; }
+    .sd-7  { opacity: 0; animation: sd7 16s linear infinite; }
+    .sd-8  { opacity: 0; animation: sd8 16s linear infinite; }
+    .sd-9  { opacity: 0; animation: sd9 16s linear infinite; }
+    .sd-10 { opacity: 0; animation: sd10 16s linear infinite; }
+    .sd-11 { opacity: 0; animation: sd11 16s linear infinite; }
+
+    .cursor {
+      fill: #39FF14;
+      animation: blink 0.75s step-end infinite;
+    }
+
+    @keyframes masterFade {
+      0%, 92% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+
+    @keyframes scrollTerminal {
+      0%, 54% { transform: translateY(0px); }
+      62% { transform: translateY(-40px); }
+      70% { transform: translateY(-90px); }
+      78% { transform: translateY(-140px); }
+      86%, 100% { transform: translateY(-180px); }
+    }
+
+    @keyframes typeCmd1 {
+      0%, 3% { width: 0px; }
+      13%, 100% { width: 240px; }
+    }
+
+    @keyframes typeCmd2 {
+      0%, 41% { width: 0px; }
+      49%, 100% { width: 95px; }
+    }
+
+    @keyframes showDmesg {
+      0%, 15% { opacity: 0; }
+      16%, 100% { opacity: 1; }
+    }
+
+    @keyframes showAscii {
+      0%, 20% { opacity: 0; }
+      22%, 100% { opacity: 1; }
+    }
+
+    @keyframes showQuote {
+      0%, 26% { opacity: 0; }
+      28%, 100% { opacity: 1; }
+    }
+
+    @keyframes showPrompt2 {
+      0%, 38% { opacity: 0; }
+      39%, 100% { opacity: 1; }
+    }
+
+    @keyframes sd1 { 0%, 52% { opacity: 0; } 53%, 100% { opacity: 1; } }
+    @keyframes sd2 { 0%, 55% { opacity: 0; } 56%, 100% { opacity: 1; } }
+    @keyframes sd3 { 0%, 58% { opacity: 0; } 59%, 100% { opacity: 1; } }
+    @keyframes sd4 { 0%, 61% { opacity: 0; } 62%, 100% { opacity: 1; } }
+    @keyframes sd5 { 0%, 64% { opacity: 0; } 65%, 100% { opacity: 1; } }
+    @keyframes sd6 { 0%, 67% { opacity: 0; } 68%, 100% { opacity: 1; } }
+    @keyframes sd7 { 0%, 70% { opacity: 0; } 71%, 100% { opacity: 1; } }
+    @keyframes sd8 { 0%, 73% { opacity: 0; } 74%, 100% { opacity: 1; } }
+    @keyframes sd9 { 0%, 76% { opacity: 0; } 77%, 100% { opacity: 1; } }
+    @keyframes sd10 { 0%, 79% { opacity: 0; } 80%, 100% { opacity: 1; } }
+    @keyframes sd11 { 0%, 82% { opacity: 0; } 83%, 100% { opacity: 1; } }
+
     @keyframes neonPulse {
       0% { filter: drop-shadow(0 0 2px #FF6800); }
-      100% { filter: drop-shadow(0 0 9px #FF6800); }
+      100% { filter: drop-shadow(0 0 8px #FF6800); }
     }
+
     @keyframes blink {
       50% { opacity: 0; }
     }
   </style>
 
+  <defs>
+    <clipPath id="terminal-viewport" clipPathUnits="userSpaceOnUse">
+      <rect x="4" y="36" width="842" height="400" rx="4"/>
+    </clipPath>
+
+    <clipPath id="cmd1-clip" clipPathUnits="userSpaceOnUse">
+      <rect class="cmd1-mask" x="178" y="42" width="0" height="22"/>
+    </clipPath>
+
+    <clipPath id="cmd2-clip" clipPathUnits="userSpaceOnUse">
+      <rect class="cmd2-mask" x="178" y="280" width="0" height="22"/>
+    </clipPath>
+  </defs>
+
   <!-- Terminal Window -->
-  <rect class="bg" x="2" y="2" width="846" height="306" />
-  <circle cx="20" cy="18" r="5" fill="#FF3131" />
-  <circle cx="38" cy="18" r="5" fill="#FFD300" />
-  <circle cx="56" cy="18" r="5" fill="#39FF14" />
-  <text class="header-text" x="425" y="22" text-anchor="middle">root@kforkernel: ~ (dmesg)</text>
+  <rect class="bg" x="2" y="2" width="846" height="436" rx="8"/>
 
-  <!-- Simulated Kernel Shutdown Logs -->
-  <text class="log log-1" x="25" y="52">[  OK  ] Stopped target Graphical Interface.</text>
-  <text class="log log-2" x="25" y="70">[  OK  ] systemd-shutdown[1]: Sending SIGTERM to remaining processes...</text>
-  <text class="log log-warn log-3" x="25" y="88">[WARN] reboot: Power down initiated by kforkernel</text>
+  <!-- Terminal Content -->
+  <g clip-path="url(#terminal-viewport)">
+    <g class="terminal-stream">
 
-  <!-- ASCII Art -->
-  <text class="ascii" x="425" y="115" text-anchor="middle" xml:space="preserve">
-   ____  _   _ ____   ___    ______   _______ 
-  / ___|| | | |  _ \ / _ \  | __ ) \ / / ____|
-  \___ \| | | | | | | | | | |  _ \\ V /|  _|  
-   ___) | |_| | |_| | |_| | | |_) || | | |___ 
-  |____/ \___/|____/ \___/  |____/ |_| |_____|
+      <!-- First Command -->
+      <text class="mono" x="24" y="58">
+        <tspan class="green">root@kforkernel</tspan><tspan class="white">:</tspan><tspan class="cyan">~</tspan><tspan class="magenta">$ </tspan>
+      </text>
+
+      <text class="mono orange" x="178" y="58" clip-path="url(#cmd1-clip)">sudo dmesg -T | tail -n 8</text>
+
+      <!-- Kernel Output -->
+      <g class="dmesg-out">
+        <text class="mono" x="24" y="80">
+          <tspan class="gray">[Thu Dec 17 07:49:00 2026]</tspan><tspan class="cyan"> kernel:</tspan><tspan class="white"> kforkernel_tty0: session EOF reached</tspan>
+        </text>
+
+        <text class="mono" x="24" y="98">
+          <tspan class="gray">[Thu Dec 17 07:49:01 2026]</tspan><tspan class="green"> [ OK ]</tspan><tspan class="white"> Rendering exit banner...</tspan>
+        </text>
+      </g>
+
+      <!-- ASCII Art (no leading newline spaces) -->
+      <text class="ascii" x="425" y="132" text-anchor="middle" xml:space="preserve"><tspan x="425" dy="0">   ____  _   _ ____   ___    ______   _______ </tspan><tspan x="425" dy="17">  / ___|| | | |  _ \ / _ \  | __ ) \ / / ____|</tspan><tspan x="425" dy="17">  \___ \| | | | | | | | | | |  _ \\ V /|  _|  </tspan><tspan x="425" dy="17">   ___) | |_| | |_| | |_| | | |_) || | | |___ </tspan><tspan x="425" dy="17">  |____/ \___/|____/ \___/  |____/ |_| |_____|</tspan></text>
+
+      <!-- Quote -->
+      <text class="quote" x="425" y="242" text-anchor="middle">
+        "Some motivating quote or something" — kforkernel ...probably
+      </text>
+
+      <!-- Second Command -->
+      <g class="prompt2">
+        <text class="mono" x="24" y="296">
+          <tspan class="green">root@kforkernel</tspan><tspan class="white">:</tspan><tspan class="cyan">~</tspan><tspan class="magenta">$ </tspan>
+        </text>
+
+        <text class="mono orange" x="178" y="296" clip-path="url(#cmd2-clip)">sudo fin</text>
+      </g>
+
+      <!-- Shutdown Sequence (tighter 19px line height) -->
+      <text class="mono sd-1" x="24" y="324">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Stopped target Graphical Interface.</tspan>
+      </text>
+
+      <text class="mono sd-2" x="24" y="343">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Stopped target Multi-User System.</tspan>
+      </text>
+
+      <text class="mono sd-3" x="24" y="362">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Stopping User Manager for UID 0 (root)...</tspan>
+      </text>
+
+      <text class="mono sd-4" x="24" y="381">
+        <tspan class="white">[ </tspan><tspan class="orange">WARN</tspan><tspan class="white"> ] systemd-shutdown[1]: Sending SIGTERM to remaining processes...</tspan>
+      </text>
+
+      <text class="mono sd-5" x="24" y="400">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Unmounted /home/kforkernel/repositories.</tspan>
+      </text>
+
+      <text class="mono sd-6" x="24" y="419">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Reached target Unmount All Filesystems.</tspan>
+      </text>
+
+      <text class="mono sd-7" x="24" y="438">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Deactivated swap /dev/nvme0n1p2.</tspan>
+      </text>
+
+      <text class="mono sd-8" x="24" y="457">
+        <tspan class="white">[  </tspan><tspan class="cyan">INFO</tspan><tspan class="white"> ] systemd-shutdownd[404]: Syncing filesystems and block devices...</tspan>
+      </text>
+
+      <text class="mono sd-9" x="24" y="476">
+        <tspan class="white">[  </tspan><tspan class="green">OK</tspan><tspan class="white">  ] Reached target System Power Off.</tspan>
+      </text>
+
+      <text class="mono sd-10" x="24" y="502">
+        <tspan class="gray">[   64.133700] </tspan><tspan class="red">acpi PM: Preparing to enter system sleep state S5</tspan>
+      </text>
+
+      <text class="mono sd-11" x="24" y="524">
+        <tspan class="gray">[   64.420069] </tspan><tspan class="magenta">reboot: Power down. Thanks for stopping by.</tspan>
+      </text>
+
+      <rect class="cursor sd-11" x="455" y="511" width="8" height="15"/>
+
+    </g>
+  </g>
+
+  <!-- Title Bar -->
+  <rect class="header-bg" x="3" y="3" width="844" height="30" rx="6"/>
+
+  <line x1="2" y1="34" x2="848" y2="34"
+        stroke="#1A1A1A" stroke-width="1"/>
+
+  <circle cx="20" cy="18" r="5" fill="#FF3131"/>
+  <circle cx="38" cy="18" r="5" fill="#FFD300"/>
+  <circle cx="56" cy="18" r="5" fill="#39FF14"/>
+
+  <text class="header-text" x="425" y="22" text-anchor="middle">
+    root@kforkernel: ~ (tty1)
   </text>
 
-  <!-- Quote & Blinking Cursor -->
-  <text class="quote" x="418" y="265" text-anchor="middle">
-    "Some motivating quote or something" — kforkernel ...probably
-  </text>
-  <rect class="cursor" x="668" y="253" width="8" height="15" />
 </svg>
