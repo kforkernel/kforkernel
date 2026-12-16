@@ -7,13 +7,13 @@
       fill: #e6edf3;
       white-space: pre;
     }
-    .prompt { fill: #39ff14; font-weight: bold; } 
-    .key { fill: #ff1744; font-weight: bold; }    
+    .prompt { fill: #39ff14; font-weight: bold; } /* Neon green (root@kforkernel) */
+    .key { fill: #ff1744; font-weight: bold; }    /* Neon red (CAPS labels) */
     .muted { fill: #8b949e; }
-    .banner { fill: #ff10f0; }                    
-    .tux { fill: #bc13fe; }                       
-    .cyan { fill: #00f5d4; }                      
-    .cmd { fill: #fff01f; }                       
+    .banner { fill: #ff10f0; }                    /* Hot neon pink (kforkernel ASCII) */
+    .tux { fill: #bc13fe; }                       /* Neon purple (Tux) */
+    .cyan { fill: #00f5d4; }                      /* Turquoise blue (ring 0) */
+    .cmd { fill: #fff01f; }                       /* Neon yellow (commands & flags) */
 
     .line {
       opacity: 0;
@@ -52,7 +52,7 @@
     <text x="24" y="70" class="text banner">| |/ /| |_ / _ \| '__| |/ / _ \ '__| '_ \ / _ \ |</text>
     <text x="24" y="88" class="text banner">|   &lt; |  _| (_) | |  |   &lt;  __/ |  | | | |  __/ |</text>
     <text x="24" y="106" class="text banner">|_|\_\|_|  \___/|_|  |_|\_\___|_|  |_| |_|\___|_|</text>
-    <text x="24" y="140" class="text muted">[ ring 0 // bare-metal -&gt; userspace ]</text>
+    <text x="24" y="140" class="text cyan">[ ring 0 // bare-metal -&gt; userspace ]</text>
   </g>
 
   <!-- Tux & Neofetch Info -->
@@ -78,7 +78,7 @@
 
   <!-- Command 1: uname -a -->
   <g class="line d3" xml:space="preserve">
-    <text x="24" y="380" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> uname -a</text>
+    <text x="24" y="380" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> <tspan class="cmd">uname -a</tspan></text>
   </g>
   <g class="line d4" xml:space="preserve">
     <text x="24" y="400" class="text">Linux kernel-dev 6.x.x-custom #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux</text>
@@ -86,7 +86,7 @@
 
   <!-- Command 2: ./whoami -->
   <g class="line d5" xml:space="preserve">
-    <text x="24" y="442" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> ./whoami --verbose</text>
+    <text x="24" y="442" class="text"><tspan class="prompt">root@kforkernel:~$</tspan> <tspan class="cmd">./whoami --verbose</tspan></text>
   </g>
   <g class="line d6" xml:space="preserve">
     <text x="24" y="472" class="text"><tspan class="key">USER:</tspan>     kforkernel</text>
