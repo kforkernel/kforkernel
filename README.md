@@ -1,9 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
-    <img src="https://shields.io⚠_SYSTEM_NOTICE-BEST_VIEWED_IN_DARK_MODE-111111?style=for-the-badge&labelColor=FFE600" alt="Best viewed in dark mode">
+    <source media="(prefers-color-scheme: dark)" srcset="img.shields.io/badge/-%20-0d1117?style=flat-square">
+    <img src="img.shields.io/badge/DISPLAY%20NOTICE-BEST%20VIEWED%20IN%20DARK%20MODE-111111?style=for-the-badge&labelColor=FFE600" alt="Best viewed in dark mode">
   </picture>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DISPLAY%20NOTICE-BEST%20VIEWED%20IN%20DARK%20MODE-111111?style=for-the-badge&labelColor=FFE600" alt="Best viewed in dark mode">
+</p>
+
+
 
 > [!TIP]
 > **Display Notice:** This profile is designed for **Dark Mode** (`Settings → Appearance → Dark default`).
