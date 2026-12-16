@@ -183,7 +183,7 @@
         <tspan class="green">root@kforkernel</tspan><tspan class="white">:</tspan><tspan class="cyan">~</tspan><tspan class="magenta">$ </tspan>
       </text>
 
-      <text class="mono orange" x="178" y="58" clip-path="url(#cmd1-clip)">sudo dmesg -T | tail -n 8</text>
+      <text class="mono orange" x="178" y="58" clip-path="url(#cmd1-clip)">sudo dmesg -T | tail -n 15</text>
 
       <!-- Kernel Output -->
       <g class="dmesg-out">
