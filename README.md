@@ -109,56 +109,139 @@
 
 ```c
 #include <stdio.h>
+#include <stddef.h>
 #include <stdbool.h>
+#include <stdint.h>
+#include <inttypes.h>
+#include "kforkernel.h"
 
-#define ARCH "x86_64"
+#define ARCH "x86_64 / AVR / ARM"
+#define ARE_WE_GO true
+#define CAP_OS_DEV      (1ULL << 0)
+#define CAP_EMBEDDED    (1ULL << 1)
+#define CAP_NETWORKING  (1ULL << 2)
+#define CAP_SYSADMIN    (1ULL << 3)
+#define CAP_ASM         (1ULL << 4)
 
-typedef enum {
-    STATUS_STUDYING,
-    STATUS_WRAPPING_UP,
-    STATUS_ACTIVE
-} State;
 
-typedef struct {
+typedef enum{
+    STATE_DONE,
+    STATE_WIP,
+    STATE_MAINTAINED
+} Status;
+
+typedef enum{
+    PHASE_PROTOTYPING,
+    PHASE_RESEARCHING,
+    PHASE_QUEUED
+} RoadmapPhase;
+
+typedef struct{
     const char *name;
-    const char *lang;
+    const char *stack;
     const char *desc;
-    State status;
+    Status status;
 } Project;
 
-int main(void) {
-    Project current[] = {
+typedef struct{
+    const char *name;
+    const char *target_stack;
+    const char *goal;
+    RoadmapPhase phase;
+} UpcomingProject;
+
+int main(void){
+    uint8_t days_without_accident = 0;
+    uint64_t capabilities = CAP_OS_DEV | CAP_EMBEDDED | CAP_NETWORKING | CAP_SYSADMIN | CAP_ASM;
+
+    printf("Capabilities mask: 0x%016" PRIX64 "\n", capabilities);
+
+    Project projects[] ={
         {
             .name   = "friction",
-            .lang   = "Rust",
-            .desc   = "Custom Linux shell (piping, redirection, job control)",
-            .status = STATUS_WRAPPING_UP
+            .stack  = "Rust",
+            .desc   = "Custom Linux shell with piping, redirection, and job control",
+            .status = STATE_WIP
         },
         {
-            .name   = "linux-c-core-utils",
-            .lang   = "C",
-            .desc   = "Reimplementing standard Linux GNU coreutils from scratch",
-            .status = STATUS_ACTIVE
+            .name   = "coreutils",
+            .stack  = "C / Rust / x86-64 Asm",
+            .desc   = "GNU coreutils & raw syscall clones (linux-c/rust-core-utils, behold, xech0)",
+            .status = STATE_WIP
         },
         {
-            .name   = "linux-rust-core-utils",
-            .lang   = "Rust",
-            .desc   = "Memory-safe Linux coreutils rewrite for systems practice",
-            .status = STATUS_ACTIVE
+            .name   = "quad-boot-server",
+            .stack  = "OpenBSD / FreeBSD / Debian / AlmaLinux",
+            .desc   = "Multi-OS bare-metal server environment spanning BSD and Linux ecosystems",
+            .status = STATE_MAINTAINED
         },
         {
-            .name   = "custom-os",
-            .lang   = "C / Rust / Asm",
-            .desc   = "Studying OS theory, bootloaders, and kernel internals",
-            .status = STATUS_STUDYING
+            .name   = "homelab-infra",
+            .stack  = "Linux / LXC / Docker / VMs / mkcert",
+            .desc   = "Self-hosted DNS-over-TLS, local CA HTTPS, SearXNG, Samba, FTP, custom dashboard & diagnostics",
+            .status = STATE_DONE
+        },
+        {
+            .name   = "cisco-net-lab",
+            .stack  = "Cisco IOS / Networking",
+            .desc   = "Custom topologies featuring OSPF, EtherChannel, STP, VLANs, VoIP, SSH, and subnetting",
+            .status = STATE_DONE
+        },
+        {
+            .name   = "pyraw_get",
+            .stack  = "Python",
+            .desc   = "Command-line HTTP/1.* browser built from scratch",
+            .status = STATE_DONE
+        },
+        {
+            .name   = "sys-cli-suite",
+            .stack  = "Rust / C",
+            .desc   = "CLI tools: AES-256 encryption (cryptkatool), gzip (klyp), integer base converter (hexbin64), notes (kli)",
+            .status = STATE_DONE
         }
     };
 
-    printf("Loaded %zu active systems projects on %s.\n",
-           sizeof(current) / sizeof(current[0]), ARCH);
+    UpcomingProject upcoming[] ={
+        {
+            .name         = "avr-chip8",
+            .target_stack = "C / AVR Assembly (8-bit MCU)",
+            .goal         = "Bare-metal CHIP-8 interpreter running directly on an 8-bit AVR microcontroller",
+            .phase        = PHASE_PROTOTYPING
+        },
+        {
+            .name         = "custom-os",
+            .target_stack = "C / Rust / Asm",
+            .goal         = "Bootloader, memory management, firmware & kernel internals",
+            .phase        = PHASE_RESEARCHING
+        },
+        {
+            .name         = "linux-net-multitool",
+            .target_stack = "Embedded Linux (SBC / SoC) / CAD",
+            .goal         = "Handheld Linux multitool for networking & pentesting with custom-designed enclosure",
+            .phase        = PHASE_QUEUED
+        }
+    };
 
-    return 0;
+    if (ARE_WE_GO){
+      printf("Loaded %zu projects and %zu upcoming targets on %s.\n",
+             sizeof(projects) / sizeof(projects[0]),
+             sizeof(upcoming) / sizeof(upcoming[0]),
+             ARCH);
+    }
+
+    if (days_without_accident > 0){
+        printf("Whoo, %" PRIu8 " days without accidents!\n", days_without_accident);
+        kernel_party(days_without_accident);
+        return 0;
+    }
+
+    else{
+        printf("0 days without accidents — back to the drawing board!\n");
+        kernel_drawing_board();
+        return 1;
+    }
 }
+
 ```
 
 ---
