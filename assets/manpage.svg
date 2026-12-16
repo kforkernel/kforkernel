@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1055" width="100%">
+<svg xmlns="http://w3.org" viewBox="0 0 860 1055" width="100%">
   <style>
     .term-text {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -36,7 +36,7 @@
 
   <!-- DESCRIPTION (0-space header, 7-space body) -->
   <text x="24" y="216" class="term-text section">DESCRIPTION</text>
-  <text x="24" y="236" class="term-text body" xml:space="preserve">       Motivated Systems Programmer with hands-on experience in <tspan class="highlight">C</tspan>, <tspan class="highlight">Rust</tspan>, Web Design,</text>
+  <text x="24" y="236" class="term-text body" xml:space="preserve">       Motivated Systems Programmer with hands-on experience in C, Rust, Web Design,</text>
   <text x="24" y="256" class="term-text body" xml:space="preserve">       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
   <text x="24" y="276" class="term-text body" xml:space="preserve">       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
   <text x="24" y="296" class="term-text body" xml:space="preserve">       and low-level systems, backed by a strong interest in Linux administration and</text>
@@ -57,18 +57,18 @@
   <text x="24" y="544" class="term-text body" xml:space="preserve">              real production tickets.</text>
 
   <text x="24" y="576" class="term-text flag" xml:space="preserve">       --education</text>
-  <text x="24" y="596" class="term-text body" xml:space="preserve">              Holds diplomas in both <tspan class="highlight">Engineering</tspan> and <tspan class="highlight">Computing</tspan>, providing a formal</text>
+  <text x="24" y="596" class="term-text body" xml:space="preserve">              Holds diplomas in both Engineering and Computing, providing a formal</text>
   <text x="24" y="616" class="term-text body" xml:space="preserve">              foundation across hardware electronics, computer design, precision</text>
   <text x="24" y="636" class="term-text body" xml:space="preserve">              machining, and software development.</text>
 
   <text x="24" y="668" class="term-text flag" xml:space="preserve">       --location</text>
-  <text x="24" y="688" class="term-text body" xml:space="preserve">              Based in <tspan class="highlight">London (UK)</tspan>, available for in-person, hybrid and remote jobs.</text>
+  <text x="24" y="688" class="term-text body" xml:space="preserve">              Based in London (UK), available for in-person, hybrid and remote jobs.</text>
 
   <!-- KEY STRENGTHS (0-space header, 7-space bullet + 3 spaces to 10-space text) -->
   <text x="24" y="724" class="term-text section">KEY STRENGTHS</text>
-  <text x="24" y="744" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Memory-safe &amp; low-level programming (<tspan class="highlight">Rust, C, C++</tspan>)</text>
-  <text x="24" y="764" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Bare-metal firmware, <tspan class="highlight">MCUs</tspan>, and custom PCB/circuit design</text>
-  <text x="24" y="784" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   <tspan class="highlight">Linux</tspan> kernel internals, system administration &amp; hardening</text>
+  <text x="24" y="744" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Memory-safe &amp; low-level programming (Rust, C, C++)</text>
+  <text x="24" y="764" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Bare-metal firmware, MCUs, and custom PCB/circuit design</text>
+  <text x="24" y="784" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Linux kernel internals, system administration &amp; hardening</text>
   <text x="24" y="804" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Networking, TCP/IP, DNS, routing &amp; infrastructure</text>
   <text x="24" y="824" class="term-text body" xml:space="preserve">       <tspan class="bullet">*</tspan>   Embedded systems, electronics &amp; hardware debugging</text>
 
