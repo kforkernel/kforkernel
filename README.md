@@ -209,6 +209,7 @@ int main(void){
 </p>
 
 
+<!--
 ```text
 KFORKERNEL(1)               Candidate Manual               KFORKERNEL(1)
 
@@ -268,6 +269,7 @@ EXIT STATUS
 SEE ALSO
        focus(2), roadmap.c(3), contact.asm(5)
 ```
+-->
 
 ---
 
