@@ -209,8 +209,8 @@ int main(void){
   <img src="./assets/manpage.svg" alt="kforkernel(1) man page" width="100%" />
 </p>
 
-<img src="./assets/contrib-galaxy.svg" alt="Contribution Galaxy" width="100%" />
-
+<img src="./assets/contrib-galaxy.svg" alt="Contribution Galaxy" width="100%"/>
+<!---->
 
 ---
 
