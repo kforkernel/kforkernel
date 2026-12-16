@@ -1,56 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 595" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1080" width="100%">
+  <style>
+    .term-text {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 13.5px;
+    }
+    .header-meta { fill: #6c7086; }
+    .section { fill: #cba6f7; font-weight: bold; }
+    .body { fill: #cdd6f4; }
+    .highlight { fill: #f9e2af; font-weight: bold; }
+    .flag { fill: #fab387; font-weight: bold; }
+    .bullet { fill: #f38ba8; font-weight: bold; }
+    .prompt { fill: #a6e3a1; font-weight: bold; }
+    .cmd { fill: #89b4fa; }
+
+    /* Letter-by-letter reveal via clip-path */
+    .type-line {
+      clip-path: inset(0 100% 0 0);
+      animation-name: typing;
+      animation-fill-mode: forwards;
+    }
+
+    @keyframes typing {
+      from { clip-path: inset(0 100% 0 0); }
+      to { clip-path: inset(0 0 0 0); }
+    }
+  </style>
+
   <!-- Terminal Window Frame -->
-  <rect width="860" height="1060" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1.5" />
+  <rect width="860" height="1080" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1.5" />
   <path d="M 10 0 H 850 A 10 10 0 0 1 860 10 V 36 H 0 V 10 A 10 10 0 0 1 10 0 Z" fill="#181825" />
   <circle cx="22" cy="18" r="6" fill="#f38ba8" />
   <circle cx="42" cy="18" r="6" fill="#f9e2af" />
   <circle cx="62" cy="18" r="6" fill="#a6e3a1" />
-  <text x="360" y="23" font-family="monospace" font-size="13.5" fill="#6c7086" xml:space="preserve">MANPAGER="sh -c 'col -bx | bat -l man -p'"</text>
+  <text x="275" y="23" class="term-text header-meta" xml:space="preserve">MANPAGER="sh -c 'col -bx | bat -l man -p'"</text>
 
-  <!-- Command Prompt -->
-  <text x="24" y="64" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.10s" dur="0.01s" fill="freeze" /><tspan fill="#a6e3a1" font-weight="bold">❯</tspan> <tspan fill="#89b4fa">man kforkernel</tspan></text>
+  <!-- Command Prompt (Typed letter-by-letter) -->
+  <text x="24" y="64" class="term-text type-line" style="animation-duration: 0.6s; animation-delay: 0.2s; animation-timing-function: steps(16, end);" xml:space="preserve"><tspan class="prompt">❯</tspan> <tspan class="cmd">man kforkernel</tspan></text>
 
   <!-- Man Header -->
-  <text x="24" y="96" opacity="0" font-family="monospace" font-size="13.5" fill="#6c7086" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.25s" dur="0.01s" fill="freeze" />KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</text>
+  <text x="24" y="96" class="term-text header-meta type-line" style="animation-duration: 0.4s; animation-delay: 0.9s; animation-timing-function: steps(84, end);" xml:space="preserve">KFORKERNEL(1)                     Candidate Manual                     KFORKERNEL(1)</text>
 
   <!-- NAME -->
-  <text x="24" y="130" opacity="0" font-family="monospace" font-size="13.5" fill="#cba6f7" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.32s" dur="0.01s" fill="freeze" />NAME</text>
-  <text x="24" y="150" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.39s" dur="0.01s" fill="freeze" />       <tspan fill="#f9e2af" font-weight="bold">kforkernel</tspan> - Systems, Embedded, Linux &amp; Network Infrastructure Engineer</text>
+  <text x="24" y="130" class="term-text section type-line" style="animation-duration: 0.15s; animation-delay: 1.35s; animation-timing-function: steps(4, end);" xml:space="preserve">NAME</text>
+  <text x="24" y="150" class="term-text body type-line" style="animation-duration: 0.7s; animation-delay: 1.5s; animation-timing-function: steps(72, end);" xml:space="preserve">       <tspan class="highlight">kforkernel</tspan> - Systems, Embedded, Linux &amp; Network Infrastructure Engineer</text>
 
   <!-- SYNOPSIS -->
-  <text x="24" y="184" opacity="0" font-family="monospace" font-size="13.5" fill="#cba6f7" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.46s" dur="0.01s" fill="freeze" />SYNOPSIS</text>
-  <text x="24" y="204" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.53s" dur="0.01s" fill="freeze" />       <tspan fill="#f9e2af" font-weight="bold">kforkernel</tspan> [<tspan fill="#fab387" font-weight="bold">--hire</tspan>] [<tspan fill="#fab387" font-weight="bold">--sponge</tspan>] [<tspan fill="#fab387" font-weight="bold">--education</tspan>] [<tspan fill="#fab387" font-weight="bold">--location</tspan>]</text>
+  <text x="24" y="184" class="term-text section type-line" style="animation-duration: 0.2s; animation-delay: 2.25s; animation-timing-function: steps(8, end);" xml:space="preserve">SYNOPSIS</text>
+  <text x="24" y="204" class="term-text body type-line" style="animation-duration: 0.65s; animation-delay: 2.45s; animation-timing-function: steps(64, end);" xml:space="preserve">       <tspan class="highlight">kforkernel</tspan> [<tspan class="flag">--hire</tspan>] [<tspan class="flag">--sponge</tspan>] [<tspan class="flag">--education</tspan>] [<tspan class="flag">--location</tspan>]</text>
 
   <!-- DESCRIPTION -->
-  <text x="24" y="238" opacity="0" font-family="monospace" font-size="13.5" fill="#cba6f7" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.01s" fill="freeze" />DESCRIPTION</text>
-  <text x="24" y="258" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.67s" dur="0.01s" fill="freeze" />       Motivated Systems Programmer with hands-on experience in <tspan fill="#f9e2af" font-weight="bold">C</tspan>, <tspan fill="#f9e2af" font-weight="bold">Rust</tspan>, Web Design,</text>
-  <text x="24" y="278" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.74s" dur="0.01s" fill="freeze" />       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
-  <text x="24" y="298" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.81s" dur="0.01s" fill="freeze" />       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
-  <text x="24" y="318" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.88s" dur="0.01s" fill="freeze" />       and low-level systems, backed by a strong interest in Linux administration and</text>
-  <text x="24" y="338" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.01s" fill="freeze" />       network engineering.</text>
+  <text x="24" y="238" class="term-text section type-line" style="animation-duration: 0.25s; animation-delay: 3.15s; animation-timing-function: steps(11, end);" xml:space="preserve">DESCRIPTION</text>
+  <text x="24" y="258" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 3.4s; animation-timing-function: steps(78, end);" xml:space="preserve">       Motivated Systems Programmer with hands-on experience in <tspan class="highlight">C</tspan>, <tspan class="highlight">Rust</tspan>, Web Design,</text>
+  <text x="24" y="278" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 4.15s; animation-timing-function: steps(79, end);" xml:space="preserve">       Systems Administration, Networking, Circuit Design, and Bare-Metal Hardware</text>
+  <text x="24" y="298" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 4.9s; animation-timing-function: steps(79, end);" xml:space="preserve">       Programming. Eager to dive deeper into embedded/MCU development, OS kernels,</text>
+  <text x="24" y="318" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 5.65s; animation-timing-function: steps(81, end);" xml:space="preserve">       and low-level systems, backed by a strong interest in Linux administration and</text>
+  <text x="24" y="338" class="term-text body type-line" style="animation-duration: 0.25s; animation-delay: 6.4s; animation-timing-function: steps(27, end);" xml:space="preserve">       network engineering.</text>
 
   <!-- OPTIONS -->
-  <text x="24" y="372" opacity="0" font-family="monospace" font-size="13.5" fill="#cba6f7" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.01s" fill="freeze" />OPTIONS</text>
+  <text x="24" y="372" class="term-text section type-line" style="animation-duration: 0.2s; animation-delay: 6.7s; animation-timing-function: steps(7, end);" xml:space="preserve">OPTIONS</text>
   
-  <text x="24" y="392" opacity="0" font-family="monospace" font-size="13.5" fill="#fab387" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.09s" dur="0.01s" fill="freeze" />       --hire</text>
-  <text x="24" y="412" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.16s" dur="0.01s" fill="freeze" />              Available for full-time and part-time roles, internships, and</text>
-  <text x="24" y="432" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.23s" dur="0.01s" fill="freeze" />              apprenticeships across Systems Engineering, Embedded/Firmware, Linux</text>
-  <text x="24" y="452" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.30s" dur="0.01s" fill="freeze" />              Infrastructure, Networking, Systems Administration, Cybersecurity,</text>
-  <text x="24" y="472" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.37s" dur="0.01s" fill="freeze" />              IT/Tech Support and General IT positions.</text>
+  <text x="24" y="392" class="term-text flag type-line" style="animation-duration: 0.2s; animation-delay: 6.9s; animation-timing-function: steps(13, end);" xml:space="preserve">       --hire</text>
+  <text x="24" y="412" class="term-text body type-line" style="animation-duration: 0.7s; animation-delay: 7.1s; animation-timing-function: steps(75, end);" xml:space="preserve">              Available for full-time and part-time roles, internships, and</text>
+  <text x="24" y="432" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 7.8s; animation-timing-function: steps(82, end);" xml:space="preserve">              apprenticeships across Systems Engineering, Embedded/Firmware, Linux</text>
+  <text x="24" y="452" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 8.55s; animation-timing-function: steps(81, end);" xml:space="preserve">              Infrastructure, Networking, Systems Administration, Cybersecurity,</text>
+  <text x="24" y="472" class="term-text body type-line" style="animation-duration: 0.55s; animation-delay: 9.3s; animation-timing-function: steps(56, end);" xml:space="preserve">              IT/Tech Support and General IT positions.</text>
 
-  <text x="24" y="502" opacity="0" font-family="monospace" font-size="13.5" fill="#fab387" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.44s" dur="0.01s" fill="freeze" />       --sponge</text>
-  <text x="24" y="522" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.51s" dur="0.01s" fill="freeze" />              High-bandwidth junior engineer eager to absorb best practices from</text>
-  <text x="24" y="542" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.58s" dur="0.01s" fill="freeze" />              senior developers, sysadmins, and network engineers while tackling</text>
-  <text x="24" y="562" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.01s" fill="freeze" />              real production tickets.</text>
+  <text x="24" y="502" class="term-text flag type-line" style="animation-duration: 0.2s; animation-delay: 9.9s; animation-timing-function: steps(15, end);" xml:space="preserve">       --sponge</text>
+  <text x="24" y="522" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 10.1s; animation-timing-function: steps(80, end);" xml:space="preserve">              High-bandwidth junior engineer eager to absorb best practices from</text>
+  <text x="24" y="542" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 10.85s; animation-timing-function: steps(80, end);" xml:space="preserve">              senior developers, sysadmins, and network engineers while tackling</text>
+  <text x="24" y="562" class="term-text body type-line" style="animation-duration: 0.4s; animation-delay: 11.6s; animation-timing-function: steps(39, end);" xml:space="preserve">              real production tickets.</text>
 
-  <text x="24" y="592" opacity="0" font-family="monospace" font-size="13.5" fill="#fab387" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.72s" dur="0.01s" fill="freeze" />       --education</text>
-  <text x="24" y="612" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.79s" dur="0.01s" fill="freeze" />              Holds diplomas in both <tspan fill="#f9e2af" font-weight="bold">Engineering</tspan> and <tspan fill="#f9e2af" font-weight="bold">Computing</tspan>, providing a formal</text>
-  <text x="24" y="632" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.86s" dur="0.01s" fill="freeze" />              foundation across hardware electronics, computer design, precision</text>
-  <text x="24" y="652" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="1.93s" dur="0.01s" fill="freeze" />              machining, and software development.</text>
+  <text x="24" y="592" class="term-text flag type-line" style="animation-duration: 0.25s; animation-delay: 12.05s; animation-timing-function: steps(18, end);" xml:space="preserve">       --education</text>
+  <text x="24" y="612" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 12.3s; animation-timing-function: steps(82, end);" xml:space="preserve">              Holds diplomas in both <tspan class="highlight">Engineering</tspan> and <tspan class="highlight">Computing</tspan>, providing a formal</text>
+  <text x="24" y="632" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 13.05s; animation-timing-function: steps(79, end);" xml:space="preserve">              foundation across hardware electronics, computer design, precision</text>
+  <text x="24" y="652" class="term-text body type-line" style="animation-duration: 0.5s; animation-delay: 13.8s; animation-timing-function: steps(49, end);" xml:space="preserve">              machining, and software development.</text>
 
-  <text x="24" y="682" opacity="0" font-family="monospace" font-size="13.5" fill="#fab387" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.01s" fill="freeze" />       --location</text>
-  <text x="24" y="702" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="2.07s" dur="0.01s" fill="freeze" />              Based in <tspan fill="#f9e2af" font-weight="bold">London (UK)</tspan>, available for in-person, hybrid and remote jobs.</text>
+  <text x="24" y="682" class="term-text flag type-line" style="animation-duration: 0.25s; animation-delay: 14.35s; animation-timing-function: steps(17, end);" xml:space="preserve">       --location</text>
+  <text x="24" y="702" class="term-text body type-line" style="animation-duration: 0.75s; animation-delay: 14.6s; animation-timing-function: steps(79, end);" xml:space="preserve">              Based in <tspan class="highlight">London (UK)</tspan>, available for in-person, hybrid and remote jobs.</text>
 
   <!-- KEY STRENGTHS -->
-  <text x="24" y="736" opacity="0" font-family="monospace" font-size="13.5" fill="#cba6f7" font-weight="bold" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="2.14s" dur="0.01s" fill="freeze" />KEY STRENGTHS</text>
-  <text x="24" y="756" opacity="0" font-family="monospace" font-size="13.5" fill="#cdd6f4" xml:space="preserve"><animate attributeName="opacity" from="0" to="1" begin="2.21s" dur="0.01s" fill="freeze" />       <tspan fill="#f38ba8" font-weight="bold">*</tspan> Memory-safe &amp; low-level programming (<tspan fill="#f9e2af" font-weight="bold">Rust, C, C++</tspan>)</text>
+  <text x="24" y="736" class="term-text section type-line" style="animation-duration: 0.25s; animation-delay: 15.4s; animation-timing-function: steps(13, end);" xml:space="preserve">KEY STRENGTHS</text>
+  <text x="24" y="756" class="term-text body type-line" style="animation-duration: 0.65s; animation-delay: 15.65s; animation-timing-function: steps(62, end);" xml:space="preserve">       <tspan class="bullet">*</tspan> Memory-safe &amp; low-level programming (<tspan class="highlight">Rust, C, C++</tspan>)</text>
+  <text x="24" y="776" class="term-text body type-line" style="animation-duration: 0.7s; animation-delay: 16.3s; animation-timing-function: steps(68, end);" xml:space="preserve">       <tspan class="bullet">*</tspan> Bare-metal firmware, <tspan class="highlight">MCUs</tspan>, and custom PCB/circuit design</text>
+  <text x="24" y="796" class="term-text body type-line" style="animation-duration: 0.7s; animation-delay: 16.95s; animation-timing-function: steps(69, end);" xml:space="preserve">       <tspan class="bullet">*</tspan> <tspan class="highlight">Linux</tspan> kernel internals, system administration &amp; hardening</text>
